@@ -3,7 +3,7 @@
 **Read first:** `AGENTS.md` (rules, "New here? Do these 5 things", Workflow), then this block, `PLAYTEST_HOWTO.md`, `docs/INVENTORY.md` (what is still Japanese), `docs/SAVESTATES.md` (fast tests), `docs/ENDING_ENGINE.md` (how ending text is drawn). `python tools/queue_status.py` lists the work queue; all open work is in `queue/`.
 
 ## Builds (outside the repo, in `C:\Users\Fluent\JG2-Project\`)
-- `1-KEEP\v161-CURRENT-play-this\justice-gakuen2-v161.cue`: NEWEST. Chain v155 -> v156 -> ... -> v161, each built on the exact previous BIN (SHA-256 below). Not everything in it has been seen in game.
+- `1-KEEP\v162-CURRENT-play-this\justice-gakuen2-v162.cue`: NEWEST (v161 is the build before it; both stay in 1-KEEP). Chain v155 -> v156 -> ... -> v162, each built on the exact previous BIN (SHA-256 below). Not everything in it has been seen in game.
 - `1-KEEP\v155-CURRENT-play-this`: last fully verified build (rollback if anything in v156-v161 breaks).
 - `1-KEEP\original-disc` and `v46-base-for-next-patch`: never remove. `2-CAN-DELETE\`: older and intermediate builds; only the user empties it.
 
@@ -16,6 +16,7 @@
 | v159 | 24 move-list sheets EDITCM + tag-attack list (`build_editcm_v159.py`) | NO | 87bd1105fda2a513c249cd3059b67b9cfdc994963edeca04bb440765b0c73673 |
 | v160 | 17 fighter name labels (`build_hud_v160.py`) | yes (BAT/SU, DAI/GO) | 8a354b8ff012a5289146a8a49b8684c3cf7611267bc699949dfc1c16eff9cc62 |
 | v161 | HITS combo counter (`build_hud_v161.py`) | yes ("2 HITS") | b2875f9873e16d4198cc2ca199ad6a7b27c03e70806ff4aa61d4ab9ff4679615 |
+| v162 | Options/Records/memory-card strings in English (`build_options_v162.py`, `options_v162.py`, `translations/options_en.json`) | Options list + SYSTEM submenu yes; rest NO | 1e279219075599e7c7b45d069929a54fe733bb0a929331cf2f27b75eaa0a2546 |
 
 Rebuild/extend: `JG2_MASTER=<sha of previous BIN> JG2_VERSION=NNN PYTHONPATH=tools python tools/<builder>.py <previous BIN> <NEW folder> [--accelerator build-tools/practice_lz.dll] --original <original disc BIN>` (new folder every time; builders enforce the exact master). New painter jobs go in the matching `tools/hud_*.py` / `endings_v156.py` / `editcm_v159.py`; translations in `translations/*.json` (English only).
 

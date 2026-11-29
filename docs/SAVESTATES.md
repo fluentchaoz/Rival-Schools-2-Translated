@@ -17,6 +17,7 @@ Then `work/fg2.ps1` and click the left margin as usual. The window opens windowe
 | 5 | NOW LOADING card (Japanese "ただいまロード中…") right before fight 1 | v155 | art is loaded from the disc after this point: shows new art on a new build |
 | 6 | Fight 1, round 1, timer about 67 | v155 | VRAM already holds the HUD art of the build that made it |
 | 7, 8 | same fight, timer about 58 and 36 | v155 | used to find the timer; otherwise redundant |
+| 8 | (since 2026-11-28) Options screen, made on a fresh v161 boot | v161 | RAM source for the string-table work; the old fight state is in work/states |
 | 9 | Fight 1 with the timer set to 1 (made by `tools/state_patch.py`) | v155 | round ends in about 8 s with TIME UP, then PERFECT! and the "SWAP LEAD ?" prompt (checked) |
 
 ## Forcing events by patching a state
