@@ -3,9 +3,9 @@
 Usage: python state_patch.py <src.sav> <dst.sav> <data_offset>=<byte> [...]
 File layout (version 66): header | zstd frame 1 = screenshot | zstd frame 2 = machine data. Header carries, as six
 consecutive u32: screenshot_compressed_size, screenshot_offset, screenshot_compression, data_compressed_size,
-data_uncompressed_size, data_offset. Offsets given here are into the DATA frame (screenshot excluded); PS1 RAM starts
-at data offset 0x2000, so PS1 address = 0x80000000 + (data_offset - 0x2000).
-Known (SLPM-86750 fight, found by diffing three states): round timer byte at data offset 0x9ecff = PS1 0x8009CCFF.
+data_uncompressed_size, data_offset. Offsets are into the decompressed DATA frame (screenshot excluded).
+In the checked SLPM-86750 QA states, PS1 RAM starts at 0x1a63. The timer byte at 0x9ecff is PS1 address 0x8009d29c.
+Verify the RAM start before applying a known address to a different state format.
 Needs Python 3.14 (compression.zstd).
 """
 import struct, sys

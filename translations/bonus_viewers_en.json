@@ -1,0 +1,76 @@
+{
+  "gallery": ["NEXT PAGE", "PREV PAGE", "BACK TO BONUS"],
+  "bank": ["WALLET", "SAVINGS"],
+  "title": "POCKET JUSTICE CONTROLS",
+  "exit": "EXIT",
+  "pages": [
+    {
+      "name": "POCKET J MAIL",
+      "body": [
+        "TRADE MAIL WITH YOUR FAVORITE CHARACTERS.",
+        "CHARACTERS WHOSE ENDINGS YOU'VE SEEN",
+        "IN SCHOOL LIFE APPEAR ON POCKETSTATION.",
+        "SPEND TIME WITH THEM TO BUILD FRIENDSHIP.",
+        "MAX IT OUT FOR A SURPRISE!"
+      ],
+      "note": [
+        "PICK A CHARACTER IN PHONE MODE.",
+        "A CHIME SOUNDS WHEN MAIL ARRIVES."
+      ],
+      "buttons": ["CONFIRM", "UP", "RIGHT", "LEFT"],
+      "actions": ["READ MAIL", "WAIT FOR MAIL", "MOVE CURSOR", "SKIP MAIL"]
+    },
+    {
+      "name": "SHOMA'S D.K. CHALLENGE",
+      "body": [
+        "THROW NINE BALLS FOR A HIGH SCORE.",
+        "RIGHT GAUGE: HEIGHT. BOTTOM GAUGE: LEFT/RIGHT.",
+        "TIME ONE PRESS OF CONFIRM TO PITCH."
+      ],
+      "note": [
+        "HIT SEVERAL PANELS AT ONCE FOR MORE POINTS.",
+        "A ROW, COLUMN OR DIAGONAL EARNS A BINGO BONUS.",
+        "MULTIPLE BINGOS AT ONCE EARN AN EXTRA BONUS."
+      ],
+      "buttons": ["CONFIRM"],
+      "actions": ["PITCH"]
+    },
+    {
+      "name": "RAN'S PHOTO OP",
+      "body": [
+        "YOU HAVE 30 SECONDS.",
+        "BETTER EXPRESSIONS",
+        "EARN MORE POINTS.",
+        "CHARACTERS APPEAR IN",
+        "THREE PANELS. AIM FOR",
+        "A GOOD EXPRESSION AND",
+        "TRIGGER ITS SHUTTER.",
+        "EACH ROLL HAS 12 SHOTS.",
+        "RELOAD WHEN IT RUNS OUT."
+      ],
+      "note": ["PHOTOS OF PRINCIPAL RAIZO OR ANGRY FACES LOSE POINTS."],
+      "buttons": ["DOWN + CONFIRM", "LEFT", "UP", "RIGHT"],
+      "actions": ["RELOAD FILM", "LEFT SHUTTER", "CENTER SHUTTER", "RIGHT SHUTTER"]
+    },
+    {
+      "name": "NAGARE'S DIVES",
+      "body": [
+        "DIVE THREE TIMES FOR UP TO",
+        "10 POINTS EACH, 30 IN ALL.",
+        "",
+        "PICK A LEVEL. HIGHER LEVELS",
+        "ARE HARDER BUT PAY MORE.",
+        "WATCH THE DEMO AND",
+        "MEMORIZE THE MOVES."
+      ],
+      "note": [
+        "IN THE AIR, COPY THE DEMO'S BUTTONS.",
+        "ACCURATE INPUT EARNS MORE POINTS.",
+        "PRESS CONFIRM BEFORE YOU HIT THE WATER.",
+        "THE CLOSER TO THE SURFACE, THE BETTER."
+      ],
+      "buttons": ["LEFT / RIGHT", "CONFIRM", "D-PAD"],
+      "actions": ["PICK LEVEL", "SET LEVEL / LAND", "PERFORM MOVES"]
+    }
+  ]
+}

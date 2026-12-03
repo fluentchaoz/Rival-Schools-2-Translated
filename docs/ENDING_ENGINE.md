@@ -1,10 +1,22 @@
-# How the ending scenes draw text (from the overlay disassembly, 2026-11-28)
+# Ending and epilogue text
 
-Source: `DAT1/END01.BIN` overlay (loaded at 0x800a2000; a disassembly was made in `work/END01.asm`), routine around 0x800a3200-0x800a34c0.
+The game pairs `DAT2/EDnn.BIZ` ending dialogue with `DAT1/ENDnn.BIN`. The 22 epilogue assets `DAT2/EDBnn.BIZ` share `DAT1/END00.BIN`, whose pointer table at 0x54 selects a script for each character. Seven narration assets reuse a script and its English copy. Batsu's pilot shipped in v167. v168 extends the same renderer changes to the full set.
 
-- The scene walks a **stream of u16 words**; control words (0xFFFF = end, others = newline / skip) and counts, then draws **one GPU sprite per character**: 16 px wide, 24 px tall, with a 17 px pitch on screen (`x = col*17 + 64`, `y = row*36 + 324`).
-- Character number `n` (a running counter) selects a **cell in the baked text image**: u = (n mod 16)*16, v = ((n mod 160) div 16)*24, texture page = n div 160 (+ a base that differs by mode). So the image is read as 16-px cells, 16 cells per 24-px band, 10 bands per 256-px column, one VRAM page per column.
-- Therefore a line on screen is a run of consecutive cells; English text can be pixel-composited into the same cells (a cell is just a 16x24 slice; the 1 px gap every 16 px is the 17 px pitch). Text is cropped to the number of cells drawn, i.e. the original ink width.
-- **EDB (epilogue) pages**: continuous character stream, 32 chars per on-screen line = a band pair in a 256-px column, read column 0 then column 1. Matches the pair-of-bands layout used for OP01 and built in v156.
-- **ED (ending dialogue) pages**: each band reads left half then right half as ONE line (32 chars on a 512-px page, 48 on 768, 64 on 1024); lines are separate speech lines, often cut at the page width on purpose (interruptions). So translate band by band; the limit per line is its original ink width.
-- Not yet read: the command stream (where newlines and counts come from); the two branches selected by the byte at 0x801f64e5 (page base 8 vs 14) probably correspond to the ED vs EDB modes. Confirm in game.
+## Drawing order
+
+The overlays load at 0x800a2000. Ending dialogue uses several script entry points per scene. Some callers set the script address several instructions before the call. ED24 jumps to a shared parser call. Read the original scripts in call order to reconstruct the Japanese panels and speaker changes.
+
+A panel begins with a two-word visual cue and first reveal delay. `(cell, count)` pairs draw a run of consecutive cells. `0xfffd` skips one destination column, `0xfffe` starts a new row, `0xfffc` advances to the next panel and `0xffff` ends the script before its final hold word.
+
+For cell `n`, the source page is `n // 160`, x is `(n % 16) * 16` and y is `((n % 160) // 16) * 24`. The original renderer places 16×24 sprites at `x = 64 + col * 17`, `y = 324 + row * 36`. The builder makes one guarded instruction edit per overlay to use a 16-pixel horizontal pitch so English strokes meet across adjacent sprites.
+
+## Editing and verifying
+
+Edit `translations/ending_panels_en.json`. Each entry is a list of panels in native order. Dialogue entries carry a speaker label and text. Narrator lines, sound effects and transition captions take a single text field. The builder fits each panel to its available rows and paints with the original palette. It updates the sprite runs and preserves cue, delay, skip, newline and termination commands.
+
+1. Run `tools/build_ending_layout_v167.py <exact v166 BIN> <new folder> --original <original BIN>` to reproduce the Batsu pilot.
+2. Run the same command with the exact v167 BIN and `--all` for v168. It verifies that Batsu's texture records and script ranges still match the pilot.
+3. Check the per-asset previews and `ending-layout-report.json`. The builder verifies native sprite readback, compression bounds and stream lengths, catalog bindings, sector ownership and EDC/ECC. Run `tools/inventory_sweep.py` on the completed BIN.
+4. Replay from Videos before the scene loads. See `SAVESTATES.md` and `PLAYTEST_LIST.md` for tested scenes.
+
+`Top Boss` follows the repo's existing Gedo terminology. ED24 uses Nagare, the swimmer whom Shoma addresses, following the spelling in the Pool Club translation. The English uses short readable speaker labels in place of some Japanese role labels. The Videos list and footer use a separate menu text system.

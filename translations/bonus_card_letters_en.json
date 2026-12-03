@@ -1,0 +1,91 @@
+{
+  "30": {
+    "lines": ["I had a blast trading emails", "and talking about everything.", "Let's go to the summer festival", "together again sometime!", "And hey, stick with me, okay?"],
+    "signature": "Batsu Ichimonji"
+  },
+  "31": {
+    "lines": ["I'm so glad we grew close.", "I've never been this close", "to anyone before...", "Let's always stay close, okay?"],
+    "signature": "from Hinata",
+    "keep": [278, 333, 22, 32],
+    "signature_right": 271
+  },
+  "32": {
+    "lines": ["I usually keep my feelings hidden.", "But when I talk to you, somehow", "I can just be myself.", "I want you to know how much", "that means to me."],
+    "signature": "Kyosuke Kagami"
+  },
+  "33": {
+    "lines": ["Baseball always came first for me.", "But then we started emailing", "and going on dates, and...", "Aw, who am I kidding?", "Baseball still comes first!"],
+    "signature": "Shoma Sawamura"
+  },
+  "34": {
+    "lines": ["I'm happiest when I'm with you.", "Even when volleyball gets tough,", "thinking of you keeps me going.", "Thanks for being there for me.", "I hope you'll stick around."],
+    "signature": "from Natsu"
+  },
+  "35": {
+    "lines": ["Thanks for coming to all my", "soccer games. Your cheering", "is what makes me give more", "than 100% every time.", "I really appreciate it!"],
+    "signature": "by Roberto"
+  },
+  "36": {
+    "lines": ["I don't get serious very often.", "I can't quite say it in Japanese,", "but I think you'll understand", "how I feel."],
+    "keep": [164, 337, 131, 45]
+  },
+  "37": {
+    "lines": ["I have so much fun with you!", "I think I really, really like you.", "I wanna be with you always.", "Let's go on a date again, okay?"],
+    "signature": "Tiffany",
+    "keep": [273, 340, 31, 28],
+    "signature_right": 266
+  },
+  "38": {
+    "lines": ["I'm deeply grateful we met.", "Let's go to church together again", "and pray that God grants us", "a lifetime of happiness.", "Amen."],
+    "signature": "Boman Delgado"
+  },
+  "39": {
+    "lines": ["Ever since we started hanging out,", "I dunno... I feel like I get how", "other people feel a little better.", "Anyway, let's keep hanging out!"],
+    "signature": "Edge"
+  },
+  "40": {
+    "lines": ["I don't really know how to say", "this, but...", "I'm glad I met you.", "Let's always... stay close, okay?"],
+    "signature": "Akira Kazama",
+    "signature_line": 4
+  },
+  "41": {
+    "lines": ["Hear me out, and don't laugh!", "Truth is, you've got me hooked.", "I'm never letting you gooo!", "Now I'm getting all bashful..."],
+    "signature": "Gan",
+    "bold": true
+  },
+  "42": {
+    "lines": ["It may sound odd coming from", "an old guy like me, but I really", "do care about you now.", "Ha ha. At my age, you'd think", "I wouldn't get so embarrassed."],
+    "signature": "Hideo Shimazu"
+  },
+  "43": {
+    "lines": ["Putting this in writing feels", "a little embarrassing.", "Still, I'm really glad we've", "been together.", "Here's to more of it."],
+    "signature": "Kyoko"
+  },
+  "44": {
+    "lines": ["I should never have opened my", "heart to an outsider like you.", "So how did it come to this?", "Perhaps this, too, is fate..."],
+    "signature": "Raizo Imawano"
+  },
+  "45": {
+    "lines": ["I feel most at ease with you!", "We're evenly matched, too!", "Let's spar again sometime.", "I'm counting on you!"],
+    "signature": "from Sakura",
+    "signature_line": 4
+  },
+  "46": {
+    "lines": ["Just keep following my lead.", "No questions asked."],
+    "first_line": 2,
+    "signature": "Daigo",
+    "signature_line": 4
+  },
+  "47": {
+    "lines": ["I'm at the beach right now!!", "There's nothing like the ocean!", "I'm all fired up! I just wish", "you could've come with me.", "Ha ha ha ha ha ha!"],
+    "signature": "Hayato, from the beach"
+  },
+  "48": {
+    "lines": ["...I don't really get it, but", "since we started trading emails,", "I can't get you out of my head.", "Is that weird?", "Oh well. Never mind."],
+    "signature": "Nagare"
+  },
+  "49": {
+    "lines": ["If word got out I sent you this,", "it'd be one heck of a scoop...", "But I don't care.", "I'm so happy right now,", "I think I could forgive anything..."],
+    "signature": "Ran, Newspaper Club"
+  }
+}

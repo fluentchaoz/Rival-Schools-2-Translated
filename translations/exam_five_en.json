@@ -1,0 +1,54 @@
+[
+  {
+    "title": "Advanced Sidesteps",
+    "intro": [
+      "When your opponent starts an attack,",
+      "sidestep while you're close to them!",
+      "You can circle around behind them!",
+      "Practice until you can do it in a real fight!"
+    ],
+    "commands": ["Circle Behind"]
+  },
+  {
+    "title": "Throw Escapes",
+    "intro": [
+      "The instant your opponent grabs you,",
+      "input a throw command of your own!",
+      "Break out of the throw",
+      "and get back on even footing!"
+    ],
+    "commands": ["Throw Break"]
+  },
+  {
+    "title": "Attack Clashes",
+    "intro": [
+      "Read your opponent's attack",
+      "and time yours to hit at the same moment!",
+      "When the attacks clash,",
+      "a flash cancels out their attack",
+      "and you gain one bar of Guts!"
+    ],
+    "commands": ["Clash"]
+  },
+  {
+    "title": "Guts Counter Mastery",
+    "intro": [
+      "Remember the Guts Counter?",
+      "Now take it a step further!",
+      "Use a Full Burn Attack",
+      "to pull off a Guts Counter!"
+    ],
+    "commands": [null, null, ["Use a Full Burn Attack", "to counter!"], null]
+  },
+  {
+    "title": "One Hit to Victory",
+    "intro": [
+      "This exam is for advanced fighters.",
+      "Master these moves and you'll see",
+      "what a difference they make!",
+      "Before you complain,",
+      "try to pull them off yourself!"
+    ],
+    "commands": ["Circle Behind", "Throw Break", "Clash", ["Use a Full Burn Attack", "to counter!"]]
+  }
+]

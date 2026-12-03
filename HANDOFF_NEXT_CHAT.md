@@ -1,24 +1,70 @@
-# START HERE (updated 2026-11-28)
+# START HERE (updated 2026-12-03)
+
+**Current playable build: v186 plus the loading-card, School Life return-menu, Solo Play chapter, Tournament label, and roster-caption patches.** Use `justice-gakuen2-roster-captions.cue` for regular playtesting.
+
+**v187 is the Fundamentals Exam 6 build (2026-12-03):** real English for all five review drills (`translations/exam_six_en.json`, `tools/build_exam_six_v187.py`) on the exact v186 BIN. Read back offline; in DuckStation all five subjects were seen (intros, HUD titles, a sample of cues, the two-line counter cue, `LEFT 30 HITS`); not every cue and the counter countdown are checked, and it is not in the roster-caption playable build. Disc: `C:/Users/Fluent/Documents/Codex/2026-11-29/le/work/v187-exam-six-a/justice-gakuen2-v187.cue`, SHA-256 `2f528a657dde4616f3cbd60137ab4effd9b0b67946bcaeca79bc8f34023a1aeb`.
+
+**Current CUE:** `C:/Users/Fluent/Documents/Codex/2026-12-02/ric/work/v186-roster-captions-qa/justice-gakuen2-roster-captions.cue`.
+
+**Fast checkpoints:** `C:/Users/Fluent/Documents/Codex/2026-12-02/ric/work/v186-roster-captions-qa/mode-select.sav` for fresh menu and roster loads, and `C:/Users/Fluent/Documents/Codex/2026-12-02/ric/work/costume-caption-qa/all-outfits-character-select.sav` for the four purchased costume variants.
+
+**Verified in Solo Play:** RAN, NAGARE, HINATA 2, NATSU 2, TIFFANY 2, and KYOKO 2. AKIRA 2 has atlas readback only. Tournament setup still has mixed-language text.
+
+**Exam 6 QA CUE:** `C:/Users/Fluent/Documents/Codex/2026-12-02/ric/work/exam-six-counter-qa/justice-gakuen2-v187.cue`. Work is tracked in `queue/open/014-school-life-ui-sheets.md` and the Exam 6 section of `PLAYTEST_LIST.md`.
 
 **Read first:** `AGENTS.md` (rules, "New here? Do these 5 things", Workflow), then this block, `PLAYTEST_HOWTO.md`, `docs/INVENTORY.md` (what is still Japanese), `docs/SAVESTATES.md` (fast tests), `docs/ENDING_ENGINE.md` (how ending text is drawn). `python tools/queue_status.py` lists the work queue; all open work is in `queue/`.
 
-## Builds (outside the repo, in `C:\Users\Fluent\JG2-Project\`)
-- `1-KEEP\v162-CURRENT-play-this\justice-gakuen2-v162.cue`: NEWEST (v161 is the build before it; both stay in 1-KEEP). Chain v155 -> v156 -> ... -> v162, each built on the exact previous BIN (SHA-256 below). Not everything in it has been seen in game.
-- `1-KEEP\v155-CURRENT-play-this`: last fully verified build (rollback if anything in v156-v161 breaks).
+## Build history and source discs
+- `1-KEEP\v162-CURRENT-play-this\justice-gakuen2-v162.cue`: older build kept in 1-KEEP. The validated v163 Records and v164 Autosave builders continue this chain. The local QA discs are in `C:\Users\Fluent\Documents\Codex\2026-11-28\g\work\records-v163\title-atlas-spacing` and `records-v164\autosave-complete`, respectively.
+- `C:\Users\Fluent\Documents\Codex\2026-11-29\le\work\v186-exam-five-a\justice-gakuen2-v186.cue` is the Exam 5 QA build. See `docs/SAVESTATES.md` for the Options, Skill 99 and Bonus checkpoints.
+- The original BIN remains in `1-KEEP/original-disc` and matches the recorded SHA-256. For original-disc playtesting, use `C:/Users/Fluent/Documents/Codex/2026-12-02/ric/work/original-disc-playtest.cue`. The CUE bundled with the original BIN refers to a different filename.
+- The local roster-caption build follows the Tournament label BIN. Local CUE: `C:/Users/Fluent/Documents/Codex/2026-12-02/ric/work/v186-roster-captions-qa/justice-gakuen2-roster-captions.cue`. `tools/roster_missing_captions.py` installs RAN, NAGARE and AKIRA 2 in all five selection atlases. Ran and Nagare were seen in Solo Play. The Akira variant was checked offline. BIN SHA-256 `e524978b8b2d33e5fdc9b0899f34486c72b369945e8e1eeb368036ebddd0a60e`.
+- The local Tournament label build follows the Solo Play chapter BIN. `tools/tournament_menu_labels.py` enlarges the Mode Select row and card tab. DuckStation verified the highlight, unselected row and tab, then opened Tournament setup. BIN SHA-256 `857a76f78878f6fb0b920a979ed6e8a7d48fb02d1f8a7be90fcd2d48094e317e`.
+- The Solo Play chapter build adds “Chapter 1” through “Chapter 7” and “Final Chapter” using `tools/solo_chapter_headings.py` on the return-menu master. Chapter 1 was seen in DuckStation. Local CUE: `C:\Users\Fluent\Documents\Codex\2026-12-02\ric\work\v186-solo-chapters-qa\justice-gakuen2-solo-chapters.cue`. BIN SHA-256 `51950d30d54d9d2cb3e20b1a856d976cefb41a5495e3bef09da1c7973bbadde9`.
+- The local School Life return-menu build follows the loading-card credits BIN. Use `tools/school_life_return_prompt.py` with the exact credits master. DuckStation verified both choices from a Mode Select checkpoint carrying the new catalog signature. BIN SHA-256 `69f38cfed9461c589375430a7503bfb903479157f1fce2bc747396e74c1ed7c2`.
+- The v186-based loading-card branch installs the shared English loading caption and Junji Ohno’s three credits. Build the caption stage with `tools/loading_card_captions.py` and the credits with `tools/loading_card_credits.py`. The verified credit BIN has SHA-256 `74a4c939d4dbc23046057e2f32fc6c567df551191f21d3ab874f88bf7ac2dbdc`. See queue 005 and the playtest log.
+- `1-KEEP\v155-CURRENT-play-this`: retained rollback build for the v156–v161 chain.
 - `1-KEEP\original-disc` and `v46-base-for-next-patch`: never remove. `2-CAN-DELETE\`: older and intermediate builds; only the user empties it.
 
 | Build | Adds (builder script in `tools/`) | Seen in game? | SHA-256 |
 |---|---|---|---|
 | v155 | "SWAP LEAD ?" prompt (`build_hud_v155.py`) | yes | 31fd479195f2138ddcc5307e6917bc3d283712c7b0b7e25247a5058b4f4fd17c |
-| v156 | 22 epilogue pages EDB (`build_endings_v156.py`) | NO | 28300c131dde3335ae6cad0ef2aa6ef4158e75f2a7a2a8795f9b165ff46f1eff |
+| v156 | 22 epilogue pages EDB (`build_endings_v156.py`) | Batsu EDB02 loads on v165 with text layout defects. Other pages pending. | 28300c131dde3335ae6cad0ef2aa6ef4158e75f2a7a2a8795f9b165ff46f1eff |
 | v157 | CLOSE WIN! banner, HEAL sprite in PL140/240/410 (`build_hud_v157.py`) | NO | 8e2baab650175d92ceb186962e5531c127161e5366eb10ed3f836379bb1ac657 |
-| v158 | 23 ED ending dialogue pages (`build_endings_v158.py`) | NO | 7da50d7426d17db637c7124cb0355bf54a44abb00b3b7a69f93380e5bbc5fada |
+| v158 | 23 ED ending dialogue pages (`build_endings_v158.py`) | Batsu ED02 loads on v165 with text layout defects. Other pages pending. | 7da50d7426d17db637c7124cb0355bf54a44abb00b3b7a69f93380e5bbc5fada |
 | v159 | 24 move-list sheets EDITCM + tag-attack list (`build_editcm_v159.py`) | NO | 87bd1105fda2a513c249cd3059b67b9cfdc994963edeca04bb440765b0c73673 |
 | v160 | 17 fighter name labels (`build_hud_v160.py`) | yes (BAT/SU, DAI/GO) | 8a354b8ff012a5289146a8a49b8684c3cf7611267bc699949dfc1c16eff9cc62 |
 | v161 | HITS combo counter (`build_hud_v161.py`) | yes ("2 HITS") | b2875f9873e16d4198cc2ca199ad6a7b27c03e70806ff4aa61d4ab9ff4679615 |
 | v162 | Options/Records/memory-card strings in English (`build_options_v162.py`, `options_v162.py`, `translations/options_en.json`) | Options list + SYSTEM submenu yes; rest NO | 1e279219075599e7c7b45d069929a54fe733bb0a929331cf2f27b75eaa0a2546 |
+| v163 | Records heading (`build_records_v163.py`) | yes | dea8529d63909ad24566b5dee4f7cdb6f0e371fdc1c815ffa8fdd4c739bdfef6 |
+| v164 | Records autosave and memory-card prompt layout (`build_autosave_v164.py`) | yes, including a save/load round trip on a copied card | 9046b80750dc6150920a79026d49faf956611175240069ddd80f6ed18b4fc8d8 |
+| v165 | Options, Game System, Key Config and Sound Test headings (`build_options_headings_v165.py`) | first three yes, Sound Test offline only | 00d75063379ace3b9f926e01c4d9154437002cbd98c0c272c69350953adaf07b |
+| v166 | English Game System help (`build_options_help_v166.py`, `translations/options_help_en.json`) | all five rows and 17 Player 1 values, Default and Exit | 18d2e085e13e47755e2bd8b3a9e1ad1979b3814755fc20bc64acb3a4f1c35a31 |
+| v167 | Rebuilds Batsu's ending and epilogue from native panel commands (`build_ending_layout_v167.py`) | Batsu ED1 and ED2 replay samples | c20b89ca22c987fcb61e0b98fe116e3ea4d368c05403f17894ee666224e2ef14 |
+| v168 | Extends the same builder to all 23 ED dialogue and 22 EDB narration assets (`--all`) | Hinata ED1 and ED2 sampled from Videos. All 45 assets checked offline. | 4934c7f250a3351dcc3f385c688fa4ed882cbe5be6bb4ebe0f32b398f2bce2f1 |
+| v169 | Bonus Videos titles, shared View Bonuses prompts, and Store text (`build_bonus_text_v169.py`) | Kyosuke replays, single card and pack receipts, point deductions, insufficient funds, and ownership count | 6ff482bec4efbc0f8030ff04967cf6cf5be6c3ec872cca6d84528e6e9dcfd827 |
+| v170 | Rainbow Bonus heading, Cards menus and grid, Poster labels, CD titles, and PocketStation menus (`build_bonus_categories_v170.py`) | Card view, exit and transfer cancellation, CD layout, and PocketStation missing-device flow | b71c57aff5cd8e9b3354effd689d0b55c61ea1bed6e43e2dcc08d23e612c2354 |
+| v171 | Four PocketStation instruction pages, J-Bank labels and Artwork controls (`build_bonus_viewers_v171.py`) | Help pages and Artwork controls verified. Poster 1 opened and closed. J-Bank reached the device prompt. | 7e50ff946ba0edf53b24fa3a1de5877f864662ae08240346cf8b03eee9740210 |
+| v172 | 20 letter cards, #30–49 (`build_bonus_card_letters_v172.py`) | Six English cards and adjacent card #50 opened. Paging and return to View Bonuses worked. | 6af7966096fe22cde944fce922d6c4c73c4b6af071c07eaa6f69de39a9128aa3 |
+| v173 | Animation credits and card numbers on #50–58 (`build_bonus_card_credits_v173.py`) | All nine cards and neighboring card #59 opened. Exit returned to View Bonuses. | a3f328314c4cd666d65949f963b92b80d3e5c14136b634a43e965a419cc83373 |
+| v174 | Akira and Kyoko designer notes and number captions on #59–60 (`build_bonus_card_designs_v174.py`) | Both notes, adjacent #58, Poster 1 and the return paths verified. | bfecb50d66c125b15a3f96b1d3efe7883e213c87715ea1ba25c5b68af5e03136 |
+| v175 | Illustration bylines, card numbers and the Our Memories caption on #10–16, #25–26 and #29 (`build_bonus_card_illustrations_v175.py`) | All ten cards, neighboring #30 and return to View Bonuses verified. | 0be0a54a2b1a195be9d2eb2d5b9405b5fba80453add315b846b3b2d5bb18c3c8 |
+| v176 | Concept titles, staff notes and card numbers on #01–09, plus the #07 trainee badge (`build_bonus_card_concepts_v176.py`) | All nine cards, neighboring #10 and return to View Bonuses verified. | d63b451b43f9a0c386d14d9543349aa356265b60d1a00f5339257f34bb6ac36f |
+| v177 | Character notes, Pocket Justice lettering, Tiffany's name and number captions on #17–24 and #27–28 (`build_bonus_card_gallery_v177.py`) | All ten opened in DuckStation. Revised #18 and #24 and the return to View Bonuses passed on the final disc. | 87cda68b9dc5939062557e8d3b90f8bc4b8f3c7b83529a1e5efa11d9841a14a1 |
+| v178 | Skill 99 menus, reports, stamps, second-term and year-end instructions, and result prompts (`build_exam_screens_v178.py`) | Term exam failure, retry and a controlled passing result verified. | c4b98a57c3b8b0ac1fe5e1fb91c70ed9ff71171be14ca1736778623c8e5fa6e2 |
+| v179 | Solid lettering for the Bonus hub choices and inactive collection rows (`build_bonus_legibility_v179.py`) | All repainted labels and the Artwork viewer entry checked. | 357817319cb663982ee7359f60f2af6acef7ac9f179690fce115f878a9c9b8cc |
+| v180 | Game System label spacing, shorter Guts values and Reset wording (`build_options_layout_v180.py`) | All revised labels, three starting Guts values, Player 1 Reset and Exit checked. | c6266bd4c47a39e414821ff0795aa28213bed1595641c1345c1922d04cdf56e2 |
+| v181 | All 30 Fundamentals subject and result titles, and the Movement Basics instructions and commands (`build_fundamentals_v181.py`) | Movement Basics selector, lesson, green failure report and retry checked in DuckStation. | 7ebed2b26e109bafc8536c275a207c7069b1da7bc01f47c8fc07c0d7022ebb39 |
+| v182 | Gravity Theory, Punching Power, Kicking Theory and Basics Review lesson text (`build_exam_one_v182.py`) | All four selector titles, Basics Review results and return, and Gravity Theory's successful crouch checked. | 2f80a4eaa18ee6eca03c4c6e710f863ceb77a7966d220bb7352b95cebb9eb131 |
+| v183 | All five Fundamentals Exam 2 lessons and commands (`build_exam_two_v183.py`) | 3D Movement checked in DuckStation. All five lessons checked offline. | 9842bc5b0fc80ab0c9621c7d5abf83075a8d002d60749b7c138968c4d5de03b6 |
+| v184 | All five Fundamentals Exam 3 lessons and commands (`build_exam_three_v184.py`) | Offense and Defense played in DuckStation. All five lessons checked offline. | ffab97682534db18395f137c9ef3011411ebe1b56bd7149201add7a39ad3c015 |
+| v185 | All five Fundamentals Exam 4 lessons and commands (`build_exam_four_v185.py`) | Progress Check played in DuckStation. All five lessons checked offline. | ad89f8a24f011eba6b400a44de868c174bc7829246f5cee641c50c9f57dc229b |
+| v186 | All five Fundamentals Exam 5 lessons and active commands (`build_exam_five_v186.py`) | Guts Counter Mastery and One Hit to Victory played in DuckStation, including both two-line cues. All five lessons checked offline. | 6ac6a02dc98f6a97c089678c19b1d61e8cbdea1abd45f24f6caaa35d6512701f |
+| v187 | All five Fundamentals Exam 6 review drills and the Hayato counter (`build_exam_six_v187.py`) | NO (offline readback only; synthetic-copy layout QA was seen) | 2f528a657dde4616f3cbd60137ab4effd9b0b67946bcaeca79bc8f34023a1aeb |
 
 Rebuild/extend: `JG2_MASTER=<sha of previous BIN> JG2_VERSION=NNN PYTHONPATH=tools python tools/<builder>.py <previous BIN> <NEW folder> [--accelerator build-tools/practice_lz.dll] --original <original disc BIN>` (new folder every time; builders enforce the exact master). New painter jobs go in the matching `tools/hud_*.py` / `endings_v156.py` / `editcm_v159.py`; translations in `translations/*.json` (English only).
+
+Prefer comparing regenerated sectors against the existing QA image to avoid making a second full disc image. The user has authorized ongoing removal of redundant verification BINs in the Codex workspace after a full SHA-256 match to a retained build and a check for save-state or playtest references. Keep the copy at its documented path.
 
 ## Testing rules that cost time when ignored
 - Close DuckStation when a test is done. Launch with `-batch -state N <cue>`; a state records its disc path (retarget with `tools/state_retarget.py`).
@@ -26,9 +72,9 @@ Rebuild/extend: `JG2_MASTER=<sha of previous BIN> JG2_VERSION=NNN PYTHONPATH=too
 - Character select needs one extra C before Start, then hold Start 0.6 s.
 
 ## Next work (priority order)
-1. See an ending and an epilogue in game on v161 (queue 011) to confirm the EDB/ED layout and the streams; fine-tune font size and breaks from that. Also view CLOSE WIN!, HEAL, the move-list screens (013), the other name labels (003 follow-up) and the 先制 popup (008).
-2. Queue 014: exam / shop / options / Edit-mode UI sheets (SIKEN, KOUBAI, OPTINFO, MENU, MOJI2, EDITMOJI, SELP).
-3. Queue 008: remaining CEFT1 strips (愛と友情のツープラトン, フィニッシュ必殺), CEFT3 copy of the banners and Training text; 005 loading-card text (ただいまロード中, credit); 006 第一話 card; 007; 015 (certificate, school songs).
+1. Queue 014 covers the Skill 99 character-select choices, a DuckStation check of the v187 Exam 6 drills (copy is built), second-term HUD counters and Edit-mode UI. All 60 collectible faces have localized captions, with original title logos and some illustrated lettering still visible. The four Posters occupy separate entries at the end of `DAT2/CARD.BIZ` and still need a text review. J-Bank's live balance UI needs a working PocketStation connection.
+2. Use the Videos checkpoint for wider ending QA as needed. Also view CLOSE WIN!, HEAL, the move-list screens (013), the other name labels (003 follow-up) and the first-hit popup (008).
+3. Queue 008: remaining CEFT1 strips (愛と友情のツープラトン, フィニッシュ必殺), CEFT3 copy of the banners and Training text; 007; 015 (certificate, school songs).
 4. Keep `docs/INVENTORY.md` current: re-run `tools/inventory_sweep.py` on each new build.
 
 Tools added recently: `inventory_sweep.py`, `ed_pages.py`, `endings_v156.py`, `editcm_v159.py`, `hud_v155/v157/v160.py`, `state_patch.py`, `state_retarget.py`, `vram_from_state.py` (+ the builders above).

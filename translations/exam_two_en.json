@@ -1,0 +1,61 @@
+[
+  {
+    "title": "Quick Steps",
+    "intro": [
+      "Double-tap forward to dash forward!",
+      "Double-tap back to backdash!",
+      "Use both to change your distance",
+      "from your opponent in a flash!"
+    ],
+    "commands": ["Forward Dash", "Backdash"]
+  },
+  {
+    "title": "3D Movement",
+    "intro": [
+      "Press both kick buttons together to sidestep",
+      "away from the camera.",
+      "To move toward the camera, hold Down",
+      "and press both kick buttons.",
+      "Learn to use both directions to your advantage!"
+    ],
+    "commands": ["Sidestep Away", "Sidestep Toward"]
+  },
+  {
+    "title": "Applied Gravity",
+    "intro": [
+      "Press Down, then Up on the D-pad",
+      "to perform a high jump!",
+      "Know when to crouch or jump",
+      "and when to jump higher.",
+      "Get a feel for how each one moves!"
+    ],
+    "commands": ["Crouch", "Jump", "High Jump"]
+  },
+  {
+    "title": "Throw Mechanics",
+    "intro": [
+      "Press both punch buttons together",
+      "to throw your opponent!",
+      "If your opponent is crouching,",
+      "crouch before you throw!"
+    ],
+    "commands": ["Standing Throw", "Crouching Throw"]
+  },
+  {
+    "title": "Special Actions Review",
+    "intro": [
+      "Have you mastered all the special actions?",
+      "Then show me.",
+      "Prove you've got them down!"
+    ],
+    "commands": [
+      "Forward Dash",
+      "Backdash",
+      "Sidestep Away",
+      "Sidestep Toward",
+      "High Jump",
+      "Standing Throw",
+      "Crouching Throw"
+    ]
+  }
+]

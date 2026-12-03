@@ -1,0 +1,20 @@
+{
+  "title": "RIVAL SCHOOLS",
+  "platform": "PLAYSTATION",
+  "animation": "OPENING & ENDING ANIMATION",
+  "design": "CHARACTER DESIGNS",
+  "production": "PRODUCTION",
+  "studio": "ASHI PRODUCTIONS",
+  "number": "CARD NO. {number}",
+  "characters": {
+    "50": "BATSU & RAIZO",
+    "51": "KYOKO & HIDEO",
+    "52": "HYO & KYOSUKE",
+    "53": "SHOMA & NATSU",
+    "54": "ROY & TIFFANY",
+    "55": "GAN & BOMAN",
+    "56": "AKIRA & DAIGO",
+    "57": "EDGE & ROBERTO",
+    "58": "HINATA & SAKURA"
+  }
+}

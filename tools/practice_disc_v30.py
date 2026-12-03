@@ -95,7 +95,8 @@ def compress_python(data,maxmatch,blocklimit,prefix,pagelimit=0):
  if count==0:start=len(out);out.extend(b'\0\0');control=0
  control|=1<<(15-count);out.extend(b'\0\0\0\0');struct.pack_into('<H',out,start,control);return bytes(out)
 
-def compress(data,source,accelerator=None):
+def compress(data,source,accelerator=None,*,allow_previous_page=False):
+ """Encode aligned blocks. With allow_previous_page, the caller can refit the final sector."""
  sp=decode(source,True);final=(sp['stream_bytes']-1)//2048*2048
  lib=None
  if accelerator:
@@ -110,13 +111,15 @@ def compress(data,source,accelerator=None):
  prefix_used=0;result=encode(0)
  if len(result)>len(source):raise ValueError('compressed output exceeds original slot')
  if len(result)<=final:
-  lo,hi=16,len(data)//2;found=None
+  lo,hi=16,len(data)//2;found=None;previous=result
   while lo<=hi:
    mid=(lo+hi)//2;c=encode(mid)
-   if len(c)<=final:lo=mid+1
+   if len(c)<=final:
+    lo=mid+1
+    if len(c)>len(previous):previous=c
    else:found=c;prefix_used=mid;hi=mid-1
-  if found is None:raise ValueError('cannot retain original final input page')
-  result=found
+  if found is None and not allow_previous_page:raise ValueError('cannot retain original final input page')
+  result=previous if allow_previous_page and (found is None or len(found)>len(source)) else found
  rp=decode(result,True)
  # A terminator at the final page boundary can straddle its two-word payload.
  # Adjust literal-prefix scheduling; retain every original decoder bound.
@@ -125,7 +128,7 @@ def compress(data,source,accelerator=None):
    candidate=encode(prefix_used+shift);cp=decode(candidate,True)
    if final<len(candidate)<=len(source) and not cp['crossing_blocks'] and cp['max_page']<=sp['max_page'] and cp['max_match']<=sp['max_match'] and cp['max_block']<=sp['max_block']:
     result=candidate;rp=cp;break
- if not(final<len(result)<=len(source)):raise ValueError('source final page / slot mismatch')
+ if not((allow_previous_page or final<len(result)) and len(result)<=len(source)):raise ValueError('source final page / slot mismatch')
  if rp['max_page']>sp['max_page'] or rp['crossing_blocks'] or rp['max_match']>sp['max_match'] or rp['max_block']>sp['max_block']:raise ValueError('decoder profile exceeded')
  if decode(result)[0]!=data:raise ValueError('compression readback mismatch')
  return result+bytes(len(source)-len(result)),dict(source=sp,rebuilt=rp)

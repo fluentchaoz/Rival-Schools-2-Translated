@@ -1,0 +1,69 @@
+[
+  {
+    "title": "Air Bursts",
+    "intro": [
+      "Hold Down-Forward and press",
+      "Heavy Punch or Heavy Kick to launch your opponent.",
+      "Chase them with a high jump",
+      "and hit them with a combo in the air!",
+      "That's an Air Burst!"
+    ],
+    "commands": ["Air Burst"]
+  },
+  {
+    "title": "Advanced Four-Way Rise",
+    "intro": [
+      "Let the opponent knock you down!",
+      "Don't recover in the air!",
+      "Press an attack button as you get up.",
+      "That's a wake-up attack!"
+    ],
+    "commands": [
+      "Rise in Place and Attack",
+      "Roll Toward Camera and Attack",
+      "Roll Forward and Attack",
+      "Roll Back and Attack"
+    ]
+  },
+  {
+    "title": "Guts Counters",
+    "intro": [
+      "Block my attack!",
+      "While blocking, input a directional attack",
+      "or the command for a special move.",
+      "Break through my attack",
+      "with a Guts Counter!"
+    ],
+    "commands": ["Guts Counter"]
+  },
+  {
+    "title": "Full Burn",
+    "intro": [
+      "Give it everything you've got!",
+      "Tap Down-Forward twice, or",
+      "tap Down-Back twice.",
+      "On the second tap, press Punch or Kick.",
+      "That's a Full Burn Attack!"
+    ],
+    "commands": ["Full Burn Attack"]
+  },
+  {
+    "title": "Progress Check",
+    "intro": [
+      "Putting in the practice, huh?",
+      "These moves all take some getting used to.",
+      "Once you've got them down,",
+      "you're as good as set to win!",
+      "Now let's see what you've got!"
+    ],
+    "commands": [
+      "Air Burst",
+      "Rise in Place and Attack",
+      "Roll Toward Camera and Attack",
+      "Roll Forward and Attack",
+      "Roll Back and Attack",
+      "Guts Counter",
+      "Full Burn Attack"
+    ]
+  }
+]

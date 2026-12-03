@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Recovery Basics",
+    "intro": [
+      "When you get knocked away,",
+      "press two or more buttons together!",
+      "You can't be hit during recovery.",
+      "Let the opponent hit you on purpose",
+      "and practice recovering!"
+    ],
+    "commands": ["Recover"]
+  },
+  {
+    "title": "Four-Way Rise",
+    "intro": [
+      "Let the opponent knock you down!",
+      "Don't recover in the air this time.",
+      "On the ground, press Forward to roll forward",
+      "or Back to roll back. Press Up to rise in place,",
+      "or Down to roll toward the camera."
+    ],
+    "commands": ["Rise in Place", "Roll Toward Camera", "Roll Forward", "Roll Back"]
+  },
+  {
+    "title": "Teamwork",
+    "intro": [
+      "Press both light attack buttons",
+      "or both heavy attack buttons",
+      "at once to launch a Team-Up attack!",
+      "Try to catch your opponent",
+      "in the middle of an attack!"
+    ],
+    "commands": ["Team-Up Attack"]
+  },
+  {
+    "title": "Combo Theory",
+    "intro": [
+      "Start with a light attack, then a heavy attack,",
+      "a directional attack and finally a special move.",
+      "Chain them together in quick succession!",
+      "Land a combo with",
+      "the number of hits I call!"
+    ],
+    "commands": ["2-Hit Combo", "3-Hit Combo", "4-Hit Combo"]
+  },
+  {
+    "title": "Offense and Defense",
+    "intro": [
+      "Clear this drill and",
+      "you'll have the basics",
+      "of Justice Gakuen down!",
+      "Now show me what you've got!"
+    ],
+    "commands": [
+      "Recover",
+      "Rise in Place",
+      "Roll Toward Camera",
+      "Roll Forward",
+      "Roll Back",
+      "Team-Up Attack",
+      "2-Hit Combo",
+      "3-Hit Combo",
+      "4-Hit Combo"
+    ]
+  }
+]

@@ -6,6 +6,14 @@
 **Verify:** offline (rendered page), then a savestate or one ending in game
 **Source:** `DAT2/ED01-ED24.BIZ` 512x256 text page at 0x4000 (ED24: 256x168); `DAT2/EDB01-EDB25.BIZ` 512x256 at 0x5f800. See `docs/INVENTORY.md` rows 1-2.
 
+## Result, 2026-11-30
+
+v167 fixed Batsu ED1 and ED2, with representative panels observed in fullscreen DuckStation from the Videos checkpoint. v168 rebuilt all 23 ending dialogue and 22 epilogue assets, including seven narration aliases. The build replayed all 430 asset panels offline and passed the disc audit with 876 catalog bindings. Both versions rebuilt to the same SHA-256 in fresh folders.
+
+Hinata ED1 and ED2 loaded on v168 and returned to Videos. The observed dialogue and narration read in order with complete lines. Other characters and story-triggered routes still need in-game coverage. The Videos menu names and footer are tracked in 014. See `docs/ENDING_ENGINE.md` for the current builder and `docs/SAVESTATES.md` for the replay fixture.
+
+## Earlier investigation
+
 ## Problem
 The ending and epilogue narration are baked Japanese images, about 49 pages, one set per ending. Same kind of image as OP01, which is done (v144).
 
@@ -27,6 +35,10 @@ The ending and epilogue narration are baked Japanese images, about 49 pages, one
 Technique: `tools/band_text_v141.py` + `build_images_v143.py` (see "FIXED in v143/v144" in `docs/archive/HANDOFF_history_v143-v154.md`: rows are pairs of 24 px bands, the game stretches about 1.3x and crops the right band to the original ink width; `surgical_lz_v143.py` for streams that do not follow the page schedule). Steps: read each page's Japanese from the sheet, write the English into `translations/` (JSON; no Japanese dumps committed), run the band painter per file, rebuild in one batch, check the rendered pages offline, then play one ending.
 
 ## Result
+
+On v165, Solo Play as Batsu with Hinata reached the English `EDB02.BIZ` epilogue after Chapter Seven. The test profile shortened the fights. The native Videos menu then replayed Batsu ED1 (`ED02.BIZ`) and ED2 (`EDB02.BIZ`) from the v165 disc. ED1 shows fragments out of order and cut letters. ED2 has cut letters and large gaps within lines. The reusable Videos checkpoint tests both scenes without running the fights again. See `docs/SAVESTATES.md` for the path and the two QA-only unlock bits.
+
+Keep this task open. Decode the draw command sequence in END00 and END02 and validate Batsu's two pages from the replay checkpoint before applying changes to the other 43 pages.
 
 ## Attempt to see an epilogue (2026-11-27, failed)
 Tried a throwaway test disc (`work/mk_test_disc.py`) with EDB05 written into the OP01 slot (catalog signature rebound) and started Solo Play from a retargeted Mode Select state: the game stopped on the character-select screen (HOLD ON!) and never showed a scene, so the epilogue scene cannot be played through the narration slot. Endings are reached only by finishing the story. The ED/EDB layout is therefore still unconfirmed in game. Ideas: find which resource id the game requests at the end of a story and patch the savestate RAM to request it; or clear a story (long).

@@ -1,8 +1,10 @@
 # Rival Schools 2 Translated
 
-## Current status (2026-11-26)
+## Current status (2026-12-03)
 
-Current build: **v149** (play from `1-KEEP\v149-CURRENT-play-this`, outside this repo). Solo Play opening, character select, shared overlay prompts and Mode Select are English and verified in game; dialogue corpus is fully translated (39,653 entries). Next target: fight HUD (`DAT2/CEFT1.BIZ`, `CEFT3.BIZ`).
+**Current playable build: v186 plus the loading-card, School Life return-menu, Solo Play chapter, Tournament label, and roster-caption patches.** Use `justice-gakuen2-roster-captions.cue` for regular playtesting.
+
+**v187 is the separate Fundamentals Exam 6 QA branch.** Its disc uses synthetic text to test layouts and live commands. The English lesson copy is pending. The v187 changes are outside the current playable build.
 
 **Working on this repo with an AI assistant? Read [AGENTS.md](AGENTS.md), then the START HERE block of [HANDOFF_NEXT_CHAT.md](HANDOFF_NEXT_CHAT.md).** Older per-version status notes (v33-v37) are in [docs/archive/](docs/archive/); superseded scripts are in [legacy/scripts/](legacy/scripts/).
 
@@ -14,7 +16,7 @@ Current build: **v149** (play from `1-KEEP\v149-CURRENT-play-this`, outside this
 - [Project handoff](docs/archive/PROJECT_HANDOFF.md): historical checkpoints and technical constraints.
 - [Translation conventions](TRANSLATION_STYLE.md).
 
-## Current state
+## Historical build notes
 
 **v32 is withdrawn after a reported native boot freeze. Latest candidate: v33
 boot hotfix.** A one-byte title-resource catalog correction preserves all v32

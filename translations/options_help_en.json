@@ -1,0 +1,34 @@
+{
+  "TECH": {
+    "help": ["Choose when tech recovery is allowed."],
+    "NORMAL": ["Default: No restrictions on tech recovery."],
+    "COND": ["You can still take hits during tech recovery."],
+    "LAND": ["Tech only when you land.", "Air recovery is disabled."],
+    "OFF": ["Tech recovery is disabled."]
+  },
+  "GUTS": {
+    "help": ["Set the starting Guts Gauge."],
+    "NORMAL": ["Default: Start with 3 stocks.", "Edit fighters are the exception."],
+    "5 START": ["Start with 5 stocks."],
+    "9 START": ["Start with 9 stocks."],
+    "0 START": ["Start with 0 stocks."],
+    "MAX": ["Guts stays full. Use Burning Vigor", "and Team-Up attacks freely."],
+    "0 FIX": ["Guts stays at zero. Burning Vigor", "and Team-Up attacks are disabled."]
+  },
+  "GUARD": {
+    "help": ["Choose how guarding works."],
+    "AUTO": ["Default: Guard automatically.", "You still need to block high or low."],
+    "MANUAL": ["You have to guard manually."]
+  },
+  "BACKDASH": {
+    "help": ["Enable or disable backdashes."],
+    "ON": ["Default: No restrictions on backdashes."],
+    "OFF": ["Backdashes are disabled."]
+  },
+  "BACKJUMP": {
+    "help": ["Adjust backward jumps."],
+    "NORMAL": ["Default: Jump backward at full distance."],
+    "SMALL": ["Backward jumps cover less distance."],
+    "OFF": ["Backward jumps are disabled."]
+  }
+}

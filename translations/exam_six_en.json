@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Review Exam 1",
+    "intro": [
+      "Do you still remember the basics?",
+      "Flashy moves alone",
+      "won't win you fights!",
+      "Don't drown in fancy moves!",
+      "Check them one more time!"
+    ],
+    "commands": ["Forward", "Back", "Crouch", "Jump", "Light Punch", "Heavy Punch", "Light Kick", "Heavy Kick"]
+  },
+  {
+    "title": "Review Exams 2 and 3",
+    "intro": [
+      "Justice High's own moves...",
+      "Do you remember them?",
+      "What?! You forgot?!",
+      "Then take another look",
+      "and refresh your memory!"
+    ],
+    "commands": [
+      "Forward Dash", "Backdash", "Sidestep Away", "Sidestep Toward", "High Jump",
+      "Standing Throw", "Crouching Throw", "Recover",
+      null, "Roll Toward Camera", null, "Roll Back",
+      "Team-Up Attack", "2-Hit Combo", "3-Hit Combo", "4-Hit Combo"
+    ]
+  },
+  {
+    "title": "Review Exams 4 and 5",
+    "intro": [
+      "You can fight without learning these,",
+      "Do you play it safe here,",
+      "or keep training? Your choice!",
+      "Win the fight against yourself!"
+    ],
+    "commands": [
+      "Air Burst", "Rise in Place and Attack", null, "Roll Forward and Attack", "Roll Back and Attack",
+      "Full Burn Attack", "Circle Behind", ["Use a Full Burn Attack", "to counter!"],
+      "Throw Break", "Clash"
+    ]
+  },
+  {
+    "title": "Review All Exams",
+    "intro": [
+      "All right, it's finally the finale!",
+      "Show me what you've learned all year",
+      "right here in front of me!",
+      "I'm counting on you!"
+    ],
+    "commands": [
+      "Forward", "Heavy Kick", "Crouch", "Standing Throw", "Sidestep Toward", "Team-Up Attack",
+      "Recover", "Full Burn Attack", null, "Throw Break", "3-Hit Combo", "Roll Forward and Attack",
+      "2-Hit Combo", "Circle Behind", "Light Kick", "Roll Back and Attack",
+      ["Use a Full Burn Attack", "to counter!"], "Backdash"
+    ]
+  },
+  {
+    "title": "Hayato's Review",
+    "intro": [
+      "Pour out everything you've got",
+      "and beat me even one second faster!",
+      "I'll go down in 30 hits!",
+      "Don't you dare hold back",
+      "because you're worried about me!"
+    ],
+    "commands": [null],
+    "counter": {"prefix": "LEFT", "suffix": "HITS"}
+  }
+]

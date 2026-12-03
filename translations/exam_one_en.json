@@ -1,0 +1,54 @@
+[
+  {
+    "title": "Gravity Theory",
+    "intro": [
+      "Vertical movement is essential",
+      "in a fight!",
+      "Press Up on the D-pad to jump.",
+      "Press Down on the D-pad to crouch.",
+      "Dominate the ground and the air!"
+    ],
+    "commands": ["Crouch", "Jump"]
+  },
+  {
+    "title": "Punching Power",
+    "intro": [
+      "Punching is a fighting basic!",
+      "Learn to use both light",
+      "and heavy punches.",
+      "Feel how fast they are",
+      "and how far they can reach!"
+    ],
+    "commands": ["Light Punch", "Heavy Punch"]
+  },
+  {
+    "title": "Kicking Theory",
+    "intro": [
+      "Kicks",
+      "are the basis for all kinds of moves.",
+      "Practice light and heavy kicks.",
+      "Learn how fast they are",
+      "and how far they reach!"
+    ],
+    "commands": ["Light Kick", "Heavy Kick"]
+  },
+  {
+    "title": "Basics Review",
+    "intro": [
+      "Show me everything you've learned!",
+      "Once these moves are second nature,",
+      "you'll know exactly what to do",
+      "when it's time for the exam!"
+    ],
+    "commands": [
+      "Forward",
+      "Back",
+      "Crouch",
+      "Jump",
+      "Light Punch",
+      "Heavy Punch",
+      "Light Kick",
+      "Heavy Kick"
+    ]
+  }
+]

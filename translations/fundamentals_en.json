@@ -1,0 +1,44 @@
+{
+  "subjects": [
+    "Movement Basics",
+    "Gravity Theory",
+    "Punching Power",
+    "Kicking Theory",
+    "Basics Review",
+    "Quick Steps",
+    "3D Movement",
+    "Applied Gravity",
+    "Throw Mechanics",
+    "Special Actions Review",
+    "Recovery Basics",
+    "Four-Way Rise",
+    "Teamwork",
+    "Combo Theory",
+    "Offense and Defense",
+    "Air Bursts",
+    "Advanced Four-Way Rise",
+    "Guts Counters",
+    "Full Burn",
+    "Progress Check",
+    "Advanced Sidesteps",
+    "Throw Escapes",
+    "Attack Clashes",
+    "Guts Counter Mastery",
+    "One Hit to Victory",
+    "Review Exam 1",
+    "Review Exams 2 and 3",
+    "Review Exams 4 and 5",
+    "Review All Exams",
+    "Hayato's Review"
+  ],
+  "movement": {
+    "intro": [
+      "Movement is the foundation of everything!",
+      "First, learn to move forward and back.",
+      "Practice until it's second nature!",
+      "Follow my commands",
+      "and get moving!"
+    ],
+    "commands": ["Forward", "Back"]
+  }
+}
