@@ -73,7 +73,7 @@ Still Japanese:
 - Club menu, stat-training menus, first school days, battles, later story
 
 ## v144 in-game survey of Solo Play (2026-11-24)
-Verified: v144 Solo Play route works. Screenshots in `work/shots/` (solo_charselect, solo_episode1, solo_fight1, returnmodeselect_prompt).
+Verified: v144 Solo Play route works. (The old screenshots from this survey were deleted in the 2026-12-03 cleanup; those screens are translated since.)
 Still Japanese, found on the Solo Play route:
 - Character select (キャラクターセレクト): red title banner; 主役 (Lead) and 相棒 (Partner) headers; top-right blinking prompt スタートボタンを押して！ / ちょっと待って！; name captions under the two portraits (バツ, ひなた) — likely a glyph or baked name atlas.
 - Episode card 第一話 (white serif on black) before the first fight, plus the top-right banner かかって来なさい！ which stays on screen through the fight.

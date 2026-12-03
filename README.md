@@ -2,9 +2,9 @@
 
 ## Current status (2026-12-03)
 
-**Current playable build: v186 plus the loading-card, School Life return-menu, Solo Play chapter, Tournament label, and roster-caption patches.** Use `justice-gakuen2-roster-captions.cue` for regular playtesting.
+**Current playable build: v186 plus the loading-card, School Life return-menu, Solo Play chapter, Tournament label and roster-caption patches** (the handoff names the CUE).
 
-**v187 is the separate Fundamentals Exam 6 QA branch.** Its disc uses synthetic text to test layouts and live commands. The English lesson copy is pending. The v187 changes are outside the current playable build.
+**v187 (Fundamentals Exam 6 in English) is built and was checked in DuckStation** on a fresh boot of its own CUE. It is not yet merged into the playable roster-caption build.
 
 **Working on this repo with an AI assistant? Read [AGENTS.md](AGENTS.md), then the START HERE block of [HANDOFF_NEXT_CHAT.md](HANDOFF_NEXT_CHAT.md).** Older per-version status notes (v33-v37) are in [docs/archive/](docs/archive/); superseded scripts are in [legacy/scripts/](legacy/scripts/).
 

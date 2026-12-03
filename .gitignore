@@ -93,3 +93,7 @@ legacy/validation/audit-images/
 legacy/validation/thumbnails-*/
 legacy/validation/**/*.png
 legacy/validation/**/*.jpg
+
+# Screenshots and captures live outside the repo (see docs/FILE_MANAGEMENT.md)
+screenshots/
+shots/

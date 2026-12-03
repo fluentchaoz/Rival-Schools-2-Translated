@@ -58,7 +58,7 @@ From Mode Select (the cursor starts on SCHOOL LIFE; Start there enters School Li
 - A round lasts 99 s. Time-up or a KO ends it; the end-of-round banners (TIME UP, FIN ISH, PERFECT!/SUPER!) show for about 1-2 s. Losing the fight leads to CONTINUE? (10 s countdown), GAME OVER, then attract mode.
 
 ## Recording brief banners
-`work/loopcap2.ps1 <seconds> <delay_ms>` grabs the screen every `delay_ms` into a **new** timestamped folder `work/shots/run-HHMMSS` (path in `work/shots/last_run.txt`); it never overwrites an earlier run. Start it just before the character-select Start; 300 s at 300 ms covers loading plus a round. Find banner frames by looking for the saturated yellow or cyan text in the middle band, then crop and view them. (`work/loopcap.ps1` is the old one that overwrote its own frames; do not use it.)
+`work/loopcap2.ps1 <seconds> <delay_ms>` grabs the screen every `delay_ms` into a **new** timestamped folder `screenshots\SCRATCH\run-HHMMSS` (path in `last_run.txt` there). Copy any frame a doc will cite into `screenshots\KEEP\<topic>` first (see `docs/FILE_MANAGEMENT.md`); it never overwrites an earlier run. Start it just before the character-select Start; 300 s at 300 ms covers loading plus a round. Find banner frames by looking for the saturated yellow or cyan text in the middle band, then crop and view them. (`work/loopcap.ps1` is the old one that overwrote its own frames; do not use it.)
 
 ## What to check on every build
 1. Boots, intro movie, title.
