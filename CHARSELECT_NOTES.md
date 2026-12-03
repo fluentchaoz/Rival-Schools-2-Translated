@@ -3,7 +3,7 @@
 Status: **implemented (v145, restyled in v146) and verified in game fullscreen: PLAYER SELECT banner, LEAD, PARTNER, name captions. The top-right prompts turned out to live in OVER.TIZ (v147).**
 
 ## What is on screen (all Japanese in v144)
-Screenshot: `work/shots/solo_charselect.jpg`.
+Screenshot: was `work/shots/solo_charselect.jpg` (deleted in the 2026-12-03 cleanup; the screen is translated).
 - Red banner キャラクターセレクト (10 glyphs, one repeated: ク x2).
 - Column headers 主役 (Lead) and 相棒 (Partner).
 - Blinking top-right prompt: スタートボタンを押して！ alternating with ちょっと待って！.
@@ -14,7 +14,7 @@ Screenshot: `work/shots/solo_charselect.jpg`.
 - Code overlays `DAT1/PLSEL1..5.BIN` (24-51 KB each, raw MIPS, first word is an 0x800aXXXX pointer, not LZ-packed).
   The Legion of Heroes background means PLSEL1/SELP1 for the Justice school; 2-5 are the other schools.
 - Textures `DAT2/SELP1..5.BIZ` (TIM members at 0x6800 school crest, 0x8800 portraits, 0x17800 text atlas 1024x256, 0x38000 font atlas 768x256).
-  Previous sheets: `work/survey2/SELPn_BIZ_*.png`, `work/s_selp.png`. Enlarged: `work/shots/selp1_17800_2x.png`, `selp1_38000_2x.png`.
+  Previous sheets: `work/survey2/SELPn_BIZ_*.png`, `work/s_selp.png`. The enlarged captures were deleted in the 2026-12-03 cleanup; regenerate from SELP1.BIZ if needed.
 - There is no Shift-JIS text and no "SELP" filename string anywhere on the disc (checked all records, raw and decoded). Strings are glyph indices into the atlases; files are loaded by catalog index.
 - 0x17800 atlas holds: stylized red banner cells (勝 ナ メ ン 戦 対 団 体 / 利 リ ー グ V S 1 2 / P キ ャ ラ ク タ セ レ ト), a 16x16 kanji/kana block that includes 主役相棒負番, the character-name labels (バツ ひなた 恭介 将馬 夏 ロベルト ロイ ティファニー ボーマン エッジ アキラ 岩 英雄 響子 雷蔵 雪 さくら 醍醐 隼人 あきら), and the prompts スタートボタンを押して下さい / この組み合わせでしますか？ / もう一回しますか？.
   Already-English cells exist in the same atlas (large and small A-Z, a-z, digits, OK!, CPU MAN, 1st-6th).

@@ -19,7 +19,7 @@ SCRATCH_NAMES = {'2-can-delete', 'scratch'}
 SKIP_DIRS = {'.git', 'node_modules', '.pnpm-store', '__pycache__', 'venv', '.venv', 'resources'}  # resources = emulator's own files
 DISC_EXTS = {'.bin', '.img', '.iso'}
 IMAGE_EXTS = {'.png', '.jpg', '.jpeg', '.gif'}
-DOC_EXTS = {'.md', '.json', '.py', '.txt'}
+DOC_EXTS = {'.md', '.json', '.txt'}  # code mentions of output names do not make a file evidence
 
 
 def read_keep_list(roots):

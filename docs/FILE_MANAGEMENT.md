@@ -16,8 +16,8 @@ One setup for every assistant (Claude, ChatGPT/Codex) and the user. Disc images 
 The audit tool treats any path containing a folder named `1-KEEP` or `KEEP`, or inside a `KEEP-LIST.txt` entry, as protected, and `2-CAN-DELETE` or `SCRATCH` as disposable. Anything else is unclassified and needs a decision.
 
 ## One checkout, one source of truth
-- The repo copy of `HANDOFF_NEXT_CHAT.md` and `PLAYTEST_LIST.md` is the source. The copies in `JG2-Project\` are mirrors made by `update-project-handoffs.py`; never edit them.
-- START HERE in the handoff names the live checkout and the current playable CUE. If two checkouts exist, say which one you are in before editing, and do not edit the other.
+- The canonical checkout is `C:\Users\Fluent\JG2-Project\repo`. Claude and Codex both work there, and it is the folder that is pushed to GitHub. Copies elsewhere (for example the dated folders under `Documents\Codex`) are stale snapshots: do not edit them, and delete them only through the protocol below.
+- There are no mirrored handoff files. `HANDOFF_NEXT_CHAT.md` and `PLAYTEST_LIST.md` exist once, in the repo.
 - Savestates record the disc path they were made on. Moving or deleting a build folder breaks states in that folder, so do not move a KEEP-LIST folder; add and remove lines in `KEEP-LIST.txt` instead.
 
 ## What counts as KEEP
