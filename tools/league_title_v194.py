@@ -1,9 +1,10 @@
 """Restore the banner `V` `S` cells and spell LEAGUE with free cells instead.
 
-v191 repainted banner cells (4,1),(5,1),(6,1) as LE / AG / UE, but the League match preview draws its centre text from
-(4,1),(5,1) as `V S` (it read `LEAG` in game). This build copies the original (4,1),(5,1),(6,1) pixels back from the v190
-BIN and paints LE, AG, UE into cells that nothing uses any more: (0,0) (old 勝 gap, replaced in v191), (4,0) (戦) and
-(2,1) (ー). The League title string in PLSEL3 (0x46c) becomes cells (0,0),(4,0),(2,1).
+v191 repainted banner cells (4,1),(5,1),(6,1) as LE / AG / UE, but the League match preview and the Tournament bracket
+draw `V S` from (4,1),(5,1) (it read `LEAG` in game). This build copies the original (4,1),(5,1) pixels back from the v190
+BIN and spells LEAGUE as two three-letter cells, `LEA` in (6,1) and `GUE` in (2,1) (ー, used only by the old League and
+Tournament titles). Cells (0,0) 勝 and (4,0) 戦 must stay: Versus/Team Battle titles and the Tournament bracket's 優勝 use them.
+The League title string in PLSEL3 (0x46c) becomes cells (6,1),(2,1).
 Runs on the exact v193 BIN with the v190 BIN as the pixel source.
 """
 
@@ -22,10 +23,10 @@ from practice_disc_v30 import Disc, compress, decode, file_sha
 TIM_OFFSET = 0x17800
 RECORDS = tuple(f'DAT2/SELP{index}.BIZ' for index in range(1, 6))
 STYLE_CELLS = ((1, 0), (2, 0), (3, 0), (1, 1), (3, 1))  # TO UR NA ME NT painted in v191: style source only
-RESTORE = ((4, 1), (5, 1), (6, 1))
-CELLS = (((0, 0), 'LE'), ((4, 0), 'AG'), ((2, 1), 'UE'))
+RESTORE = ((4, 1), (5, 1))
+CELLS = (((6, 1), 'LEA'), ((2, 1), 'GUE'))
 LEAGUE_OLD = bytes([3, 4, 1, 5, 1, 6, 1])
-LEAGUE_NEW = bytes([3, 0, 0, 4, 0, 2, 1])
+LEAGUE_NEW = bytes([2, 6, 1, 2, 1, 0, 0])
 
 
 def cells(raw_new, raw_old, font):
@@ -42,7 +43,7 @@ def cells(raw_new, raw_old, font):
         rect = banner_rect(cell)
         core = np.zeros((32, 32), dtype=bool)
         for index, letter in enumerate(text):
-            core |= place(render_mask(letter, 13, 22, font=str(font), stretch=True), 32, 32, 'left', 2 + index * 15)
+            core |= place(render_mask(letter, 9, 22, font=str(font), stretch=True), 32, 32, 'left', 2 + index * 10)
         pixels = paint(pixels, rect, core, 1, style, shadow=(2, 2, 13))
         rects.append(rect)
     changed = bytearray(raw_new)

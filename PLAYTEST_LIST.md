@@ -335,6 +335,8 @@ Seen in game (walk from Mode Select, v161): fighter name labels BAT/SU and DAI/G
 - Built on v192 with league_prompts_v193.py, BIN SHA-256 adbcea2b...4375. Fresh boot in DuckStation: Tournament and League player select show `SELECT = BACK`; League setup shows `HOW MANY TEAMS?`; League table shows `OW OL 1st` (W/L headers).
 - Open: League match preview center banner shows `LEAG` (third cell missing/clipped); Yes/No, `Is this lineup OK?`, `Play again?`, `Shuffle team order?` still unseen.
 
-## v194 League preview centre `V S` (2026-12-04)
+## v194 League/Tournament V S and prompts (2026-12-04)
 
-- Fresh boot of v194: League setup title LEAGUE, League match preview centre reads `V S` (was `LEAG` in v191-v193), Tournament title and SELECT = BACK unchanged. BIN SHA-256 01cd1d95...c240. Cells (0,0), (4,0), (2,1) now hold LE/AG/UE; check any screen that still used 勝/戦/ー banner cells if one turns up.
+- Fresh boot of v194 (BIN SHA-256 334d8a43...2e): League title LEAGUE (LEA/GUE cells), League preview and Tournament bracket show `V S`, Tournament and League `SELECT = BACK`, Tournament `Shuffle team order?` with Yes/No box (both look right), `Ready OK ?`.
+- Seen still Japanese: Tournament bracket 優勝 (cells 優 + (0,0) 勝; (0,0) is shared with Versus titles).
+- Unseen: `Is this lineup OK?`, `Play again?`. Versus is skipped by the Mode Select cursor on one pad; League (3 teams) and Tournament (8) never showed them. Try League with 2 teams, Co-op, or a second pad in DuckStation.
