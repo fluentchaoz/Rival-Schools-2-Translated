@@ -334,3 +334,7 @@ Seen in game (walk from Mode Select, v161): fighter name labels BAT/SU and DAI/G
 
 - Built on v192 with league_prompts_v193.py, BIN SHA-256 adbcea2b...4375. Fresh boot in DuckStation: Tournament and League player select show `SELECT = BACK`; League setup shows `HOW MANY TEAMS?`; League table shows `OW OL 1st` (W/L headers).
 - Open: League match preview center banner shows `LEAG` (third cell missing/clipped); Yes/No, `Is this lineup OK?`, `Play again?`, `Shuffle team order?` still unseen.
+
+## v194 League preview centre `V S` (2026-12-04)
+
+- Fresh boot of v194: League setup title LEAGUE, League match preview centre reads `V S` (was `LEAG` in v191-v193), Tournament title and SELECT = BACK unchanged. BIN SHA-256 01cd1d95...c240. Cells (0,0), (4,0), (2,1) now hold LE/AG/UE; check any screen that still used 勝/戦/ー banner cells if one turns up.
