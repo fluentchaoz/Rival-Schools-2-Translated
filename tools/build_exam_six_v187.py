@@ -11,7 +11,7 @@ from build_records_v163 import DISC_SIZE
 from practice_disc_v30 import Disc, file_sha, sha
 
 
-MASTER = '6ac6a02dc98f6a97c089678c19b1d61e8cbdea1abd45f24f6caaa35d6512701f'
+MASTER = '54009cb6adb6acb11ef7669b5ed18d4ab2ab22c16b0ebd823a6d5d7095c84227'  # v191 BIN (was v186 6ac6a02d...)
 OVERLAY_HASHES = (
     '65489e0a61bd9de4bee2ecb4173d8ca4d469bd4409848c8f5218df36e05b9f60',
     'bada7a915164733ca1b636e4aa9995997fcd1b90e03f32d20a1a4a283eb3fac6',
@@ -23,7 +23,7 @@ COUNTER_MEMBER = 29
 
 def read_layout(master):
     if master.stat().st_size != DISC_SIZE or file_sha(master) != MASTER:
-        raise ValueError('Expected the exact v186 BIN')
+        raise ValueError('Expected the exact v191 BIN')
     source = Disc(master)
     overlays = [source.record(name) for name, _, _ in OVERLAYS]
     if tuple(map(sha, overlays)) != OVERLAY_HASHES:
