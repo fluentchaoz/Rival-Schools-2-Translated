@@ -1,8 +1,14 @@
-# START HERE (updated 2026-12-03)
+# START HERE (updated 2026-12-04)
 
 **Canonical checkout (the only one to edit): `C:/Users/Fluent/JG2-Project/repo`.** Open Claude or Codex there. Older copies, such as the dated Codex folder `Documents/Codex/2026-11-29/le/work/repo`, are stale snapshots: do not edit them. See `docs/FILE_MANAGEMENT.md`.
 
-**Current playable build: v186 plus the loading-card, School Life return-menu, Solo Play chapter, Tournament label, and roster-caption patches.** Use `justice-gakuen2-roster-captions.cue` for regular playtesting.
+**Current playable build (2026-12-04): v191.** It is the v186 line (loading-card, School Life return-menu, Solo Play chapters, Tournament Mode Select label, roster captions) plus v188 (Skill 99 branch popup), v190 (Player Select prompts) and v191 (Tournament/League headers). **CUE: `C:/Users/Fluent/JG2-Project/qa/v191-charselect-headers/justice-gakuen2-charselect-headers.cue`** (BIN SHA-256 `54009cb6adb6acb11ef7669b5ed18d4ab2ab22c16b0ebd823a6d5d7095c84227`). Everything is on origin/main (HEAD `1d9bc48` or later). The next builder takes the v191 BIN as its exact master.
+
+**Not yet merged into the playable line: v187 (Fundamentals Exam 6).** v187 was built on the v186 BIN (`6ac6a02d...`); `tools/build_exam_six_v187.py` is locked to that SHA, so merging means changing its `MASTER` constant to the v191 BIN's SHA-256 and rebuilding into a new folder. It edits only the practical-exam overlays (`OVERLAY_HASHES` in the builder), which v188-v191 did not touch, so those hash checks should still pass; if the build reports a catalog mismatch, re-bind it as the other builders do. Then re-test the five Exam 6 subjects. This is the recommended next step.
+
+**Work still open, in order:** (1) merge v187 into v191; (2) League/Tournament leftovers: `SELECTボタン = BACK` (both), League `何組参加しますか`, the League table 勝/敗, which are glyph-pair strings in `DAT1/PLSEL3.BIN` / `PLSEL4.BIN` (generic font atlas, SELP TIM 0x38000), not yet decoded; (3) prompts built but unseen in game: `Is this lineup OK?`, `Play again?`, `Shuffle team order?`, Yes/No; (4) queue 014 (Solo chapters 2-7 subtitles, second-term HUD counters, Edit-mode UI, Posters), 008, 015.
+
+**Practicalities:** disc images stay outside git (`JG2-Project/qa/vNNN-topic`, listed in `KEEP-LIST.txt`; v189 folder is superseded and unlisted). Test on a fresh boot of the newest CUE with DuckStation fullscreen, following `PLAYTEST_HOWTO.md` (Enter=Start, C=confirm, X=cancel, Backspace=Select; hold_key about 0.2 s; Down presses one at a time). A route to the Player Select prompts: Mode Select > League, C, C (3 teams), C x8 (picks), C, C (table), C (match preview). Python with numpy: `C:/Users/Fluent/JG2-Project/venv/Scripts/python.exe`. Commit/push/delete only on the user's yes.
 
 **v191 adds English Tournament and League headers (2026-12-04), built on v190** (`tools/charselect_headers_v191.py`): `TOURNAMENT` and `LEAGUE` replace トーナメント戦 / リーグ戦, and the PLAYER SELECT banner gap no longer shows the stray 勝. Mechanism: PLSEL4 (Tournament, at 0x494) and PLSEL3 (League, at 0x46c) spell their titles as (col,row) lists of 32x32 cells on the SELP atlas banner page (TIM 0x17800, x=256). The ナ/メ/ン/リ/グ cells and the unused V812 cells (4..7,1) became two-letter cells (TO UR NA ME NT / LE AG UE); the banner now uses blank cell (7,1) instead of (0,0). Output `C:/Users/Fluent/JG2-Project/qa/v191-charselect-headers/justice-gakuen2-charselect-headers.cue`, SHA-256 `54009cb6adb6acb11ef7669b5ed18d4ab2ab22c16b0ebd823a6d5d7095c84227`. **Seen in DuckStation on a fresh boot:** Tournament and League headers and PLAYER SELECT. **Still Japanese:** `SELECTボタン = BACK` (both), League `何組参加しますか` (how many teams), the League table (勝/敗) and the match-preview `OK!`. Those are glyph-pair lists in PLSEL3/PLSEL4 (e.g. PLSEL3 at 0x440: (0x13,0x0d),(0x14,0x0d),(0,0x0e)...), not yet decoded; they use the generic font atlas (SELP TIM 0x38000), not the banner page.
 
@@ -12,11 +18,11 @@
 
 **v187 is the Fundamentals Exam 6 build (2026-12-03):** real English for all five review drills (`translations/exam_six_en.json`, `tools/build_exam_six_v187.py`) on the exact v186 BIN. Read back offline; in DuckStation all five subjects were seen (intros, HUD titles, a sample of cues, the two-line counter cue, `LEFT 30 HITS`); not every cue and the counter countdown are checked, and it is not in the roster-caption playable build. Disc: `C:/Users/Fluent/Documents/Codex/2026-11-29/le/work/v187-exam-six-a/justice-gakuen2-v187.cue`, SHA-256 `2f528a657dde4616f3cbd60137ab4effd9b0b67946bcaeca79bc8f34023a1aeb`.
 
-**Current CUE:** `C:/Users/Fluent/Documents/Codex/2026-12-02/ric/work/v186-roster-captions-qa/justice-gakuen2-roster-captions.cue`.
+**Previous playable CUE (v186 roster captions, the master of v188):** `C:/Users/Fluent/Documents/Codex/2026-12-02/ric/work/v186-roster-captions-qa/justice-gakuen2-roster-captions.cue`.
 
 **Fast checkpoints:** `C:/Users/Fluent/Documents/Codex/2026-12-02/ric/work/v186-roster-captions-qa/mode-select.sav` for fresh menu and roster loads, and `C:/Users/Fluent/Documents/Codex/2026-12-02/ric/work/costume-caption-qa/all-outfits-character-select.sav` for the four purchased costume variants.
 
-**Verified in Solo Play:** RAN, NAGARE, HINATA 2, NATSU 2, TIFFANY 2, and KYOKO 2. AKIRA 2 has atlas readback only. Tournament setup still has mixed-language text.
+**Verified in Solo Play:** RAN, NAGARE, HINATA 2, NATSU 2, TIFFANY 2, and KYOKO 2. AKIRA 2 has atlas readback only. Tournament and League headers are English (v191); their `SELECTボタン = BACK` line is still Japanese.
 
 **Exam 6 QA CUE:** `C:/Users/Fluent/Documents/Codex/2026-12-02/ric/work/exam-six-counter-qa/justice-gakuen2-v187.cue`. Work is tracked in `queue/open/014-school-life-ui-sheets.md` and the Exam 6 section of `PLAYTEST_LIST.md`.
 
@@ -69,6 +75,9 @@
 | v185 | All five Fundamentals Exam 4 lessons and commands (`build_exam_four_v185.py`) | Progress Check played in DuckStation. All five lessons checked offline. | ad89f8a24f011eba6b400a44de868c174bc7829246f5cee641c50c9f57dc229b |
 | v186 | All five Fundamentals Exam 5 lessons and active commands (`build_exam_five_v186.py`) | Guts Counter Mastery and One Hit to Victory played in DuckStation, including both two-line cues. All five lessons checked offline. | 6ac6a02dc98f6a97c089678c19b1d61e8cbdea1abd45f24f6caaa35d6512701f |
 | v187 | All five Fundamentals Exam 6 review drills and the Hayato counter (`build_exam_six_v187.py`) | NO (offline readback only; synthetic-copy layout QA was seen) | 2f528a657dde4616f3cbd60137ab4effd9b0b67946bcaeca79bc8f34023a1aeb |
+| v188 | Skill 99 branch popup labels (`skill99_popup_labels.py`) | Seen on fresh boot. | 64aee857406921f1d5bc50c5384f7dd3ee47124597325396fcda7bcbfc6a959e |
+| v190 | Player Select prompts: Ready OK ?, controller/START, lineup, play again, shuffle, Yes/No (`charselect_prompts_v190.py`; v189 was superseded) | Ready OK ? seen in League match preview; rest unseen. | 7fb846f695716ad18a73ac3a903b3d448690be7fdd9a2c541d17e61056deae8b |
+| v191 | TOURNAMENT and LEAGUE headers, blank PLAYER SELECT gap (`charselect_headers_v191.py`) | Seen on fresh boot. | 54009cb6adb6acb11ef7669b5ed18d4ab2ab22c16b0ebd823a6d5d7095c84227 |
 
 Rebuild/extend: `JG2_MASTER=<sha of previous BIN> JG2_VERSION=NNN PYTHONPATH=tools python tools/<builder>.py <previous BIN> <NEW folder> [--accelerator build-tools/practice_lz.dll] --original <original disc BIN>` (new folder every time; builders enforce the exact master). New painter jobs go in the matching `tools/hud_*.py` / `endings_v156.py` / `editcm_v159.py`; translations in `translations/*.json` (English only).
 
@@ -80,7 +89,7 @@ Prefer comparing regenerated sectors against the existing QA image to avoid maki
 - Character select needs one extra C before Start, then hold Start 0.6 s.
 
 ## Next work (priority order)
-1. Queue 014 covers the Skill 99 character-select choices, a DuckStation check of the v187 Exam 6 drills (copy is built), second-term HUD counters and Edit-mode UI. All 60 collectible faces have localized captions, with original title logos and some illustrated lettering still visible. The four Posters occupy separate entries at the end of `DAT2/CARD.BIZ` and still need a text review. J-Bank's live balance UI needs a working PocketStation connection.
+1. Merge v187 into the v191 line (see the top block). Queue 014 covers the remaining items: second-term HUD counters and Edit-mode UI. All 60 collectible faces have localized captions, with original title logos and some illustrated lettering still visible. The four Posters occupy separate entries at the end of `DAT2/CARD.BIZ` and still need a text review. J-Bank's live balance UI needs a working PocketStation connection.
 2. Use the Videos checkpoint for wider ending QA as needed. Also view CLOSE WIN!, HEAL, the move-list screens (013), the other name labels (003 follow-up) and the first-hit popup (008).
 3. Queue 008: remaining CEFT1 strips (愛と友情のツープラトン, フィニッシュ必殺), CEFT3 copy of the banners and Training text; 007; 015 (certificate, school songs).
 4. Keep `docs/INVENTORY.md` current: re-run `tools/inventory_sweep.py` on each new build.

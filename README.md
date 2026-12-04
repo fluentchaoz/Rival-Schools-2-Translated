@@ -2,7 +2,7 @@
 
 ## Current status (2026-12-03)
 
-**Current playable build: v186 plus the loading-card, School Life return-menu, Solo Play chapter, Tournament label and roster-caption patches** (the handoff names the CUE).
+**Current playable build: v191** (the v186 line plus the Skill 99 popup, Player Select prompts and Tournament/League headers; the handoff names the CUE).
 
 **v187 (Fundamentals Exam 6 in English) is built and was checked in DuckStation** on a fresh boot of its own CUE. It is not yet merged into the playable roster-caption build.
 

@@ -83,3 +83,5 @@ Hayato’s Review builds its counter outside the lesson command table. TESTMJ me
 
 
 v187 (2026-12-03) translates the five Exam 6 review drills, including the Hayato counter. Offline only; still to see in DuckStation. See PLAYTEST_LIST.
+
+v188 (2026-12-04) translates the Skill 99 branch popup (`'99 Exam`, `Review the Basics`); seen in game. v190 adds the other Player Select atlas prompts; only `Ready OK ?` has been seen. v187 Exam 6 was later seen in DuckStation (all five subjects) and still needs merging into the v191 line.

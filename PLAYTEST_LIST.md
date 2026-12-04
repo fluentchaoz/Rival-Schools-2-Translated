@@ -319,3 +319,8 @@ Seen in game (walk from Mode Select, v161): fighter name labels BAT/SU and DAI/G
 ## v188 Skill 99 branch popup (2026-12-04)
 
 - On a fresh boot of the v188 CUE, Skill 99 > Player Select > C, C showed the popup with `'99 Exam` and `Review the Basics`; both fit the box and match the font weight of the surrounding captions. Unverified: the other SELP atlas prompts (shuffle question, yes/no, controller/START, confirm, play again) are still Japanese.
+
+## v190 and v191 Player Select prompts and headers (2026-12-04)
+
+- v190: League > match preview showed `Ready OK ?` (two cells around the game's own OK). The v189 attempt had split it into `Read OK y?`. Unseen: `Is this lineup OK?`, `Play again?`, `Shuffle team order?`, Yes/No, and the widened controller box.
+- v191: fresh boot, Tournament and League showed `TOURNAMENT` / `LEAGUE` headers and a clean `PLAYER   SELECT`. Still Japanese: `SELECTボタン = BACK`, League `何組参加しますか`, the League table 勝/敗. Not rechecked: the Skill 99 and Solo Play selects after the banner-gap change.
