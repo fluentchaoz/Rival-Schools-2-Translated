@@ -315,3 +315,7 @@ Seen in game (walk from Mode Select, v161): fighter name labels BAT/SU and DAI/G
 - Bought all four outfits in the Bonus Store using test points on a copied save with an isolated memory card. All four rows showed SOLD OUT after purchase.
 - In DuckStation, pressing Start on each Solo Play lead slot switched to the alternate portrait and displayed HINATA 2, NATSU 2, TIFFANY 2, or KYOKO 2. All four captions fit beneath the portraits.
 - Start on masked Akira kept the portrait and AKIRA caption. AKIRA 2 passed decoded-atlas readback, and its in-game use remains unverified.
+
+## v188 Skill 99 branch popup (2026-12-04)
+
+- On a fresh boot of the v188 CUE, Skill 99 > Player Select > C, C showed the popup with `'99 Exam` and `Review the Basics`; both fit the box and match the font weight of the surrounding captions. Unverified: the other SELP atlas prompts (shuffle question, yes/no, controller/START, confirm, play again) are still Japanese.

@@ -4,6 +4,8 @@
 
 **Current playable build: v186 plus the loading-card, School Life return-menu, Solo Play chapter, Tournament label, and roster-caption patches.** Use `justice-gakuen2-roster-captions.cue` for regular playtesting.
 
+**v188 is the Skill 99 branch popup build (2026-12-04):** English for the two Player Select popup labels, `Review the Basics` and `'99 Exam`, painted into the shared text atlas (TIM 0x17800) of all five `DAT2/SELP1..5.BIZ` records (`tools/skill99_popup_labels.py`, source boxes SHA-checked) on the exact roster-captions BIN (`e524978b...`). **Verified in DuckStation on a fresh boot** (Skill 99 > Player Select > C, C: both labels fit the popup). Output: `C:/Users/Fluent/JG2-Project/qa/v188-skill99-labels/justice-gakuen2-skill99-labels.cue`, SHA-256 `64aee857406921f1d5bc50c5384f7dd3ee47124597325396fcda7bcbfc6a959e`. The same atlas still holds unseen Japanese prompts (team shuffle question, yes/no box, controller/START prompts, 'combination OK?', 'play again?') that are not yet translated.
+
 **v187 is the Fundamentals Exam 6 build (2026-12-03):** real English for all five review drills (`translations/exam_six_en.json`, `tools/build_exam_six_v187.py`) on the exact v186 BIN. Read back offline; in DuckStation all five subjects were seen (intros, HUD titles, a sample of cues, the two-line counter cue, `LEFT 30 HITS`); not every cue and the counter countdown are checked, and it is not in the roster-caption playable build. Disc: `C:/Users/Fluent/Documents/Codex/2026-11-29/le/work/v187-exam-six-a/justice-gakuen2-v187.cue`, SHA-256 `2f528a657dde4616f3cbd60137ab4effd9b0b67946bcaeca79bc8f34023a1aeb`.
 
 **Current CUE:** `C:/Users/Fluent/Documents/Codex/2026-12-02/ric/work/v186-roster-captions-qa/justice-gakuen2-roster-captions.cue`.
