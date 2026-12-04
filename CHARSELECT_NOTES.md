@@ -36,3 +36,9 @@ These are leads, not a decoded format. Stride-12 and stride-8 descriptor scans (
 
 ## Related untranslated screens on the same route
 Episode card 第一話, banner かかって来なさい！, fight HUD (第一戦, 準備OK!!, vertical name labels). See `PLAYTEST_LIST.md`, section "v144 in-game survey".
+
+## League/Tournament leftovers: what the 2026-12-04 decode attempt found (v192 base)
+- The 0x38000 font atlas (768x256 TIM, Latin + kana + menu kanji, 3 blocks of 12 columns x 12 rows) exists ONLY in `DAT2/SELP1.BIZ` (decoded length 0x50200). SELP2..5 decode to exactly 0x38000 bytes and have no such TIM, so PLSEL3/PLSEL4 (League/Tournament) cannot be indexing it directly out of their own SELP record.
+- Searching PLSEL1..5 for the (col,row) byte pairs of 何組参加 (20,9)(21,9)(22,9)(23,9), 勝 (12,10) and 敗 (21,11) in that atlas finds nothing for 何組/敗, so the strings are NOT plain (col,row) pairs into the 0x38000 atlas.
+- PLSEL3/4 0x300-0x44f is a full grid table of (col,row) pairs (cols 0..0x14, rows 6..0x0e), i.e. a glyph-id to cell table; 0x450+ holds glyph-id lists (e.g. `07 0a 00 00 02 03 01 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f 10 14 13 1a 19 11 12`) and sprite position records. The banner strings patched in v191 are count-less (col,row) lists on the 0x17800 banner page, a different mechanism.
+- Next step needs the draw routine (disassemble the PLSEL3 code with `work/mips.py`, find the reader of 0x450 lists) or an in-game VRAM capture of the League screen to see which atlas page the 何組参加しますか / 勝 / 敗 / SELECTボタン cells come from. Alternative: repaint the cells they use on whichever page that is, as v191 did.
