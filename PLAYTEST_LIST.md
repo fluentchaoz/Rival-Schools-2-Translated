@@ -328,4 +328,4 @@ Seen in game (walk from Mode Select, v161): fighter name labels BAT/SU and DAI/G
 ## v192 Exam 6 merged into v191 (2026-12-04)
 
 - Built with build_exam_six_v187.py on the v191 BIN (BIN SHA-256 9bb1c1ae...a970e, 55 sectors). Fresh boot in DuckStation: subject 1 shows the English intro, REVIEW EXAM 1 title and a Light Punch cue.
-- Still to re-test on v192: subjects 2-5 (intros, cues, counter countdown) and the Skill 99 popup/League headers regression check.
+- Subjects 2-5 also seen on v192 (fresh boot): intros, HUD titles (REVIEW EXAMS 2 AND 3 / 4 AND 5 / REVIEW ALL EXAMS / HAYATO'S REVIEW), cues (Backdash, Use a Full Burn Attack to counter!, Roll Back and Attack, LEFT 30 HITS). Pause > BACK returns to Mode Select. Not checked: later cues, the counter countdown, grades.
