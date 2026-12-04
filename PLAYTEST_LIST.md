@@ -329,3 +329,8 @@ Seen in game (walk from Mode Select, v161): fighter name labels BAT/SU and DAI/G
 
 - Built with build_exam_six_v187.py on the v191 BIN (BIN SHA-256 9bb1c1ae...a970e, 55 sectors). Fresh boot in DuckStation: subject 1 shows the English intro, REVIEW EXAM 1 title and a Light Punch cue.
 - Subjects 2-5 also seen on v192 (fresh boot): intros, HUD titles (REVIEW EXAMS 2 AND 3 / 4 AND 5 / REVIEW ALL EXAMS / HAYATO'S REVIEW), cues (Backdash, Use a Full Burn Attack to counter!, Roll Back and Attack, LEFT 30 HITS). Pause > BACK returns to Mode Select. Not checked: later cues, the counter countdown, grades.
+
+## v193 League/Tournament prompts (2026-12-04)
+
+- Built on v192 with league_prompts_v193.py, BIN SHA-256 adbcea2b...4375. Fresh boot in DuckStation: Tournament and League player select show `SELECT = BACK`; League setup shows `HOW MANY TEAMS?`; League table shows `OW OL 1st` (W/L headers).
+- Open: League match preview center banner shows `LEAG` (third cell missing/clipped); Yes/No, `Is this lineup OK?`, `Play again?`, `Shuffle team order?` still unseen.
