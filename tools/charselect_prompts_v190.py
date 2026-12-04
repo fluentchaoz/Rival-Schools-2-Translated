@@ -14,10 +14,11 @@ from practice_disc_v30 import Disc, compress, decode, file_sha, sha
 TIM_OFFSET = 0x17800
 RECORDS = tuple(f'DAT2/SELP{index}.BIZ' for index in range(1, 6))
 CAPTIONS = (
-    ('Ready?', (608, 148, 58, 20), 'b4292dfdbeec269a80b9b6833da774f5d791641e543bc5ef2ea1bef78392e3bf', 13, 0),
-    ('Controller to use:', (512, 177, 196, 19), '5ef062ffd5cf5ce1346613ab9409e062f7e4efdda0b3db16e04f7355bef146b7', 12, 0),
-    ('Press START', (512, 197, 196, 20), 'dcc52173bc72b90fd774182ca693de27e3604b89cd8e2588729089fb436f1a5e', 12, 0),
-    ('Is this lineup OK?', (514, 217, 196, 18), 'eae166ae624ffb4b340bc9b81e700d44b7cb81349d7f7084a1b33a15221faba2', 13, 0),
+    ('Ready', (608, 148, 42, 20), '903a70a619865ec9c73257e3e76b7ab0bd4c666829cbe0822319ba2960d8143d', 13, 0),
+    ('?', (651, 148, 16, 20), 'e406bcaffa965c122ba2abeecd8ade8c97e2d2a3466199b6461cdc3842b680d0', 13, 0),
+    ('Controller to use:', (512, 177, 200, 19), 'dbffcb4073f8e6647f3e23c4a6486dd1904742ac0dc1a7f3ec6a2ef1963c49b2', 12, 0),
+    ('Press START', (512, 197, 200, 20), '811f0cb82fc432db47e943d9401653b93ab91ed12aab501c9b27518142775c07', 12, 0),
+    ('Is this lineup OK?', (514, 217, 198, 18), 'cb644964f92f2a01338ac10f7ef9e247fca6b82544b6e0a1b35f193bacecd8d7', 13, 0),
     ('Play again?', (514, 236, 161, 19), '961b4cbe34824841af60d7972d30fb1d1371bc416861f05e3272bfd9dffbd89a', 13, 0),
     ('Shuffle team order?', (768, 73, 199, 26), '0a08d40503d2dd2b5ace54e0d1ccc3e989dfcc31206e065337aac220bdbb9385', 14, 0),
     ('Yes', (807, 43, 36, 19), 'f590980b4143e8ff4e095784a4937700ba45477b43be953ac9ac0b472d26b0ad', 11, 6),
