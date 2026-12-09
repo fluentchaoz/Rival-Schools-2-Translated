@@ -346,3 +346,9 @@ Seen in game (walk from Mode Select, v161): fighter name labels BAT/SU and DAI/G
 - Built on v194 with bracket_winner_v195.py; BIN SHA-256 969198cf...1b4a (qa/v195b-bracket-winner). Fresh boot in DuckStation: Tournament, 8 picks, Shuffle team order? Yes, bracket shows `WIN` / `NER` beside the trophy (v195 first attempt had a merged I and was replaced).
 - Unseen: `Is this lineup OK?`, `Play again?`; later bracket rounds and the champion screen were not played.
 
+
+## v196 Solo chapter subtitles and captions (2026-12-09)
+
+- Built on v195b with solo_chapter_captions_v196.py, BIN SHA-256 eae0b6cb...b3b9 (qa/v196-chapter-captions). Offline readback of all eight cards clean.
+- Fresh boot, Solo Play: the Chapter 1 pre-title card shows only the heading. The new subtitle and caption rows were NOT seen; unverified. Chapters 2-7 and Final not reached.
+
