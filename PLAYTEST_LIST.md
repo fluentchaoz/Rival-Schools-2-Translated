@@ -340,3 +340,9 @@ Seen in game (walk from Mode Select, v161): fighter name labels BAT/SU and DAI/G
 - Fresh boot of v194 (BIN SHA-256 334d8a43...2e): League title LEAGUE (LEA/GUE cells), League preview and Tournament bracket show `V S`, Tournament and League `SELECT = BACK`, Tournament `Shuffle team order?` with Yes/No box (both look right), `Ready OK ?`.
 - Seen still Japanese: Tournament bracket 優勝 (cells 優 + (0,0) 勝; (0,0) is shared with Versus titles).
 - Unseen: `Is this lineup OK?`, `Play again?`. Versus is skipped by the Mode Select cursor on one pad; League (3 teams) and Tournament (8) never showed them. Try League with 2 teams, Co-op, or a second pad in DuckStation.
+
+## v195 Tournament bracket WINNER (2026-12-09)
+
+- Built on v194 with bracket_winner_v195.py; BIN SHA-256 969198cf...1b4a (qa/v195b-bracket-winner). Fresh boot in DuckStation: Tournament, 8 picks, Shuffle team order? Yes, bracket shows `WIN` / `NER` beside the trophy (v195 first attempt had a merged I and was replaced).
+- Unseen: `Is this lineup OK?`, `Play again?`; later bracket rounds and the champion screen were not played.
+
