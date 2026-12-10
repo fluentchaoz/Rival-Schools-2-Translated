@@ -352,3 +352,8 @@ Seen in game (walk from Mode Select, v161): fighter name labels BAT/SU and DAI/G
 - Built on v195b with solo_chapter_captions_v196.py, BIN SHA-256 eae0b6cb...b3b9 (qa/v196-chapter-captions). Offline readback of all eight cards clean.
 - Fresh boot, Solo Play: the Chapter 1 pre-title card shows only the heading. The new subtitle and caption rows were NOT seen; unverified. Chapters 2-7 and Final not reached.
 - Follow-up with a 300 ms frame recording: the Chapter 1 card shows only the heading for about 2.5 s; no subtitle or caption row appears. Frame: screenshots/KEEP/solo-chapter-card/chapter1-card-v196.png. The v196 rows are not drawn at this transition.
+
+## v197 (2026-12-10): Edit mode sheet
+Seen: `EDIT CHARACTER ENTRY` and `Saved Fighters` (Mode Select > Edit).
+- Unseen (need Edit character data or a password): school names, range tabs, `Unavailable`, `Battle Tactics`, `Checking Memory Card...`.
+- Still Japanese: the four side buttons and the load messages on the Edit screen.
