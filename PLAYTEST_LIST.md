@@ -357,3 +357,8 @@ Seen in game (walk from Mode Select, v161): fighter name labels BAT/SU and DAI/G
 Seen: `EDIT CHARACTER ENTRY` and `Saved Fighters` (Mode Select > Edit).
 - Unseen (need Edit character data or a password): school names, range tabs, `Unavailable`, `Battle Tactics`, `Checking Memory Card...`.
 - Still Japanese: the four side buttons and the load messages on the Edit screen.
+
+## v198 (2026-12-10): Edit mode screen text
+Seen: side buttons, Not loaded, Load data? Yes/No, Loading, No save data for this mode, Press a button.
+- Unseen (need an Edit character): fighter menu buttons, help lines, status/profile panels, memory card errors. Check line breaks, centring and Boy/Girl.
+- Cosmetic: the Yes highlight covers only two letters.
