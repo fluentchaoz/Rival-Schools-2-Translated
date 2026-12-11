@@ -29,3 +29,14 @@ The earlier note that "N発 and 先制 are not in this sheet" was WRONG: it came
 
 ## 先制 popup (searched 2026-11-28, not found)
 The yellow-green "先制" (first hit) popup that appears near the right-hand name label after the first hit is not among the CEFT1 cells that remain unpainted (every component outside the known jobs was listed: only the HUD frames, GAME OVER, digits and strips). It is not in CEFT2-CEFT6 or CEFT3's Training atlas either. It may reuse the 制 cell from the 制圧! row (now "SU") or live in another file. To find it: capture the popup in game (screenshot right after the first hit, on v161) and check whether the second glyph now reads SU; otherwise save a state while it is showing and look at VRAM (`tools/vram_from_state.py`).
+
+## Inventory 2026-12-11 (v199 disc, CEFT1 TIM 0x10800 and the 1024x128 effects sheet)
+Still Japanese after v198 (all offline findings, not yet triggered in game):
+- Pink-bar strip 愛と友情のツープラトン at about (576,112,127,31) of the 768x256 sheet, with the フィニッシュ必殺 strip under it (the `HITS 0` counter beside it is already English).
+- Two small round badges that read 電 and 流 (about x 26-68, y 186-201) next to the GAN label, and two long vertical Japanese name labels (about x 120-140, y 194-250 and x 145-162, y 200-247). Which fighters they belong to is unknown.
+- The dream-attack burst word 友情 in the 1024x128 effects sheet: 友 at about (385,35) and 情 at about (385,115), part of a vertical burst sprite.
+Already English in this sheet: TIME UP, DRAW, WIN, CLOSE, 1 2 3, DREAM ATTACK / GUTS COUNTER, SWAP LEAD? / SWAP ALLY? / PUSH BUTTON, FINAL / ROUND / FIGHT! / FINISH, HITS, and the abbreviated vertical name labels. The `SU FECT PER!` strip looks split (SUPER! / PERFECT) and should be seen in game.
+Not found in any CEFT sheet: the 先制 popup (see above). CEFT3 holds a Training-mode atlas and a banner copy at x-256.
+Next: trigger a finish move and a dream attack in a fight to learn when each strip shows, then paint the pink-bar pair and the 友情 burst with the `hud_v155` painter.
+
+v200 (2026-12-11) painted the pink-bar and フィニッシュ strips (`tools/fight_strips_v200.py`); not yet seen in game. Left: 友情 burst word, two long name labels, 電/流 badges, 先制 popup.

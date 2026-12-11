@@ -365,3 +365,6 @@ Seen: side buttons, Not loaded, Load data? Yes/No, Loading, No save data for thi
 
 ## v199 (2026-12-11): Edit mode move-name pictures, unseen
 Built from `DAT2/EDITCE.BIZ`, offline-verified only. Needs an Edit character to appear. Check that each fighter's move list is legible, centred and not clipped, and that no sheet is garbled.
+
+## v200 (2026-12-11): finishing-move strips, unseen
+Fight HUD seen intact. Check after a finishing-move KO (a tag finisher): `FRIENDSHIP TEAM-UP` on the pink bar and `FINISHING MOVE` beside the FIN ISH banner; legibility, and that `MOVE` does not touch the HITS counter.
