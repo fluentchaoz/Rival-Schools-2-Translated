@@ -1,0 +1,917 @@
+{
+"note": "Move-name rows of DAT2/EDITCE.BIZ: one entry per sheet, one item per 20-pixel row (null = leave as is).",
+"entries": [
+[
+{
+"jp": "正波拳",
+"en": "Seiha Fist"
+},
+{
+"jp": "幻影キック",
+"en": "Phantom Kick"
+},
+{
+"jp": "咲桜拳",
+"en": "Cherry Bloom Fist"
+},
+{
+"jp": "島津流正波拳",
+"en": "Shimazu Seiha Fist"
+},
+{
+"jp": "ダブル幻影キック",
+"en": "Double Phantom Kick"
+},
+{
+"jp": "乱れ桜",
+"en": "Falling Cherry Blossoms"
+}
+],
+[
+{
+"jp": "実直拳",
+"en": "Honest Fist"
+},
+{
+"jp": "ジャンピングサーブ",
+"en": "Jumping Serve"
+},
+{
+"jp": "雷鋭蹴",
+"en": "Lightning Edge Kick"
+},
+{
+"jp": "大嵐",
+"en": "Great Storm"
+},
+{
+"jp": "島津流真実直拳",
+"en": "Shimazu True Fist"
+},
+{
+"jp": "ファイヤーアタック",
+"en": "Fire Attack"
+},
+{
+"jp": "スーパータッチダウン",
+"en": "Super Touchdown"
+}
+],
+[
+{
+"jp": "裏斬り",
+"en": "Back Slash"
+},
+{
+"jp": "スライディングキック",
+"en": "Sliding Kick"
+},
+{
+"jp": "旋蹴舞",
+"en": "Whirling Kick Dance"
+},
+{
+"jp": "分身魔球",
+"en": "Split-Image Magic Ball"
+},
+{
+"jp": "空中分身魔球",
+"en": "Air Split-Image Ball"
+},
+{
+"jp": "春一番",
+"en": "First Spring Gale"
+}
+],
+[
+{
+"jp": "旋風脚",
+"en": "Whirlwind Kick"
+},
+{
+"jp": "剛速球",
+"en": "Super Fastball"
+},
+{
+"jp": "出席確認",
+"en": "Attendance Check"
+},
+{
+"jp": "春一番",
+"en": "First Spring Gale"
+},
+{
+"jp": "爆裂Vゴール",
+"en": "Explosive V-Goal"
+},
+{
+"jp": "分身魔球",
+"en": "Split-Image Magic Ball"
+},
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+[
+{
+"jp": "グルービーパンチ",
+"en": "Groovy Punch"
+},
+{
+"jp": "昇陽拳",
+"en": "Rising Sun Fist"
+},
+{
+"jp": "裏裡門",
+"en": "Hidden Gate"
+},
+{
+"jp": "石砕牙",
+"en": "Stone-Crushing Fang"
+},
+{
+"jp": "グルービースペシャル",
+"en": "Groovy Special"
+},
+{
+"jp": "千本スパイク",
+"en": "Thousand Spikes"
+},
+{
+"jp": "真空天仰波動拳",
+"en": "Vacuum Sky Wave Fist"
+}
+],
+[
+{
+"jp": "豪快リード",
+"en": "Bold Lead"
+},
+{
+"jp": "殺人スライディング",
+"en": "Killer Slide"
+},
+{
+"jp": "スライディングレシーブ",
+"en": "Sliding Receive"
+},
+{
+"jp": "六腑突き",
+"en": "Six-Organ Thrust"
+},
+{
+"jp": "連脚弾",
+"en": "Rapid Kick Bullet"
+},
+{
+"jp": "スーパー側転",
+"en": "Super Cartwheel"
+},
+{
+"jp": "忌野流六腑突き",
+"en": "Imano Six-Organ Thrust"
+},
+{
+"jp": "気功塊",
+"en": "Ki Mass"
+}
+],
+[
+{
+"jp": "ゴッドアッパー",
+"en": "God Upper"
+},
+{
+"jp": "ゴッドストレート",
+"en": "God Straight"
+},
+{
+"jp": "大嵐",
+"en": "Great Storm"
+},
+{
+"jp": "ガッツアッパー",
+"en": "Guts Upper"
+},
+{
+"jp": "スクリューパイルドライバー",
+"en": "Screw Pile Driver"
+},
+{
+"jp": "噴火山",
+"en": "Eruption"
+},
+{
+"jp": "Wスクリューパイルドライバー",
+"en": "Double Screw Pile Driver"
+}
+],
+[
+{
+"jp": "人工呼吸",
+"en": "Mouth-to-Mouth"
+},
+{
+"jp": "触診",
+"en": "Palpation"
+},
+{
+"jp": "伸身",
+"en": "Layout Dive"
+},
+{
+"jp": "雷神アッパー",
+"en": "Thunder God Upper"
+},
+{
+"jp": "春一番",
+"en": "First Spring Gale"
+},
+{
+"jp": "スーパー雷神アッパー",
+"en": "Super Thunder God Upper"
+},
+{
+"jp": "死の介護",
+"en": "Deadly Nursing Care"
+}
+],
+[
+{
+"jp": "飛び込み",
+"en": "Dive"
+},
+{
+"jp": "空中飛び込み",
+"en": "Air Dive"
+},
+{
+"jp": "ゴッドラリアット",
+"en": "God Lariat"
+},
+{
+"jp": "春風脚",
+"en": "Spring Breeze Kick"
+},
+{
+"jp": "超飛び込み",
+"en": "Super Dive"
+},
+{
+"jp": "真空蒼空波動拳",
+"en": "Vacuum Sky Wave Fist"
+},
+{
+"jp": "ヘブンズクロス",
+"en": "Heaven's Cross"
+}
+],
+[
+{
+"jp": "回診",
+"en": "Rounds"
+},
+{
+"jp": "回転レシーブ",
+"en": "Spinning Receive"
+},
+{
+"jp": "幻影キック",
+"en": "Phantom Kick"
+},
+{
+"jp": "ファイヤー旋風脚",
+"en": "Fire Whirlwind Kick"
+},
+{
+"jp": "空中ファイヤー旋風脚",
+"en": "Air Fire Whirlwind Kick"
+},
+{
+"jp": "ワンダフルキック",
+"en": "Wonderful Kick"
+},
+null
+],
+[
+{
+"jp": "号外!",
+"en": "Extra!"
+},
+{
+"jp": "シャイニングセーブ",
+"en": "Shining Save"
+},
+{
+"jp": "岩石落とし",
+"en": "Rock Drop"
+},
+{
+"jp": "空中気功塊",
+"en": "Air Ki Mass"
+},
+{
+"jp": "破の連舞",
+"en": "Breaking Dance Chain"
+},
+{
+"jp": "島津流真実直拳",
+"en": "Shimazu True Fist"
+}
+],
+[
+{
+"jp": "スタンプキック",
+"en": "Stamp Kick"
+},
+{
+"jp": "エキサイティングキック",
+"en": "Exciting Kick"
+},
+{
+"jp": "ライジングキック",
+"en": "Rising Kick"
+},
+{
+"jp": "雷鋭蹴",
+"en": "Lightning Edge Kick"
+},
+{
+"jp": "空中気功塊",
+"en": "Air Ki Mass"
+},
+{
+"jp": "島津流雷鋭蹴",
+"en": "Shimazu Lightning Kick"
+}
+],
+[
+{
+"jp": "鉄砲突き",
+"en": "Tepo Thrust"
+},
+{
+"jp": "ゴッドラリアット",
+"en": "God Lariat"
+},
+{
+"jp": "乱れ鉄砲突き",
+"en": "Wild Tepo Thrusts"
+},
+{
+"jp": "咲桜拳",
+"en": "Cherry Bloom Fist"
+},
+{
+"jp": "ヘブンズクロス",
+"en": "Heaven's Cross"
+}
+],
+[
+{
+"jp": "片翼の構",
+"en": "One-Wing Stance"
+},
+{
+"jp": "昇天切開",
+"en": "Ascension Cut"
+},
+{
+"jp": "炎舞脚",
+"en": "Flame Dance Kick"
+},
+{
+"jp": "気合弾",
+"en": "Spirit Bullet"
+},
+{
+"jp": "天獄への階段",
+"en": "Stairway to Heaven"
+},
+{
+"jp": "全開気合弾",
+"en": "Full Spirit Bullet"
+}
+],
+[
+{
+"jp": "無双突き",
+"en": "Peerless Thrust"
+},
+{
+"jp": "柏手破り",
+"en": "Hand-Clap Break"
+},
+{
+"jp": "シャイニングセーブ",
+"en": "Shining Save"
+},
+{
+"jp": "無双正拳突き",
+"en": "Peerless Fist Thrust"
+},
+{
+"jp": "島津流正波拳",
+"en": "Shimazu Seiha Fist"
+}
+],
+[
+{
+"jp": "無双蹴り",
+"en": "Peerless Kick"
+},
+{
+"jp": "三日月キック",
+"en": "Crescent Kick"
+},
+{
+"jp": "ライジングキック",
+"en": "Rising Kick"
+},
+{
+"jp": "爆裂Vゴール",
+"en": "Explosive V-Goal"
+},
+{
+"jp": "春一番",
+"en": "First Spring Gale"
+}
+],
+[
+{
+"jp": "ダイナマイトストレート",
+"en": "Dynamite Straight"
+},
+{
+"jp": "ツイスターアッパー",
+"en": "Twister Upper"
+},
+{
+"jp": "クロスカッター",
+"en": "Cross Cutter"
+},
+{
+"jp": "真円脚",
+"en": "True Circle Kick"
+},
+{
+"jp": "トリプルツイスター",
+"en": "Triple Twister"
+},
+{
+"jp": "拡散クロスカッター",
+"en": "Spreading Cross Cutter"
+}
+],
+[
+{
+"jp": "鉄砲突き",
+"en": "Tepo Thrust"
+},
+{
+"jp": "片翼の構",
+"en": "One-Wing Stance"
+},
+{
+"jp": "ビューティフルスピン",
+"en": "Beautiful Spin"
+},
+{
+"jp": "咲桜拳",
+"en": "Cherry Bloom Fist"
+},
+{
+"jp": "天獄への階段",
+"en": "Stairway to Heaven"
+},
+{
+"jp": "ワンダフルキック",
+"en": "Wonderful Kick"
+}
+],
+[
+{
+"jp": "ゴッドラッシュ",
+"en": "God Rush"
+},
+{
+"jp": "ジャンピングサーブ",
+"en": "Jumping Serve"
+},
+{
+"jp": "グルービーナックル",
+"en": "Groovy Knuckle"
+},
+{
+"jp": "千本スパイク",
+"en": "Thousand Spikes"
+},
+{
+"jp": "ファイヤーアタック",
+"en": "Fire Attack"
+},
+{
+"jp": "噴火山",
+"en": "Eruption"
+}
+],
+[
+{
+"jp": "クロスカウンター",
+"en": "Cross Counter"
+},
+{
+"jp": "流星キック",
+"en": "Meteor Kick"
+},
+{
+"jp": "空中気合弾",
+"en": "Air Spirit Bullet"
+},
+{
+"jp": "ライジングキック",
+"en": "Rising Kick"
+},
+{
+"jp": "空中ライジングキック",
+"en": "Air Rising Kick"
+},
+{
+"jp": "全開流星キック",
+"en": "Full Meteor Kick"
+},
+{
+"jp": "熱血クロスカウンター",
+"en": "Hot-Blood Cross Counter"
+},
+{
+"jp": "空中全開気合弾",
+"en": "Air Full Spirit Bullet"
+}
+],
+[
+{
+"jp": "波動拳",
+"en": "Wave Fist"
+},
+{
+"jp": "ゴッドラリアット",
+"en": "God Lariat"
+},
+{
+"jp": "春風脚",
+"en": "Spring Breeze Kick"
+},
+{
+"jp": "空中春風脚",
+"en": "Air Spring Breeze Kick"
+},
+{
+"jp": "真空波動拳",
+"en": "Vacuum Wave Fist"
+},
+{
+"jp": "ヘブンズクロス",
+"en": "Heaven's Cross"
+},
+{
+"jp": "ファイヤー旋風脚",
+"en": "Fire Whirlwind Kick"
+}
+],
+[
+{
+"jp": "幻影キック",
+"en": "Phantom Kick"
+},
+{
+"jp": "幻影ウエーブ",
+"en": "Phantom Wave"
+},
+{
+"jp": "連撃拳",
+"en": "Combo Fist"
+},
+{
+"jp": "出席確認",
+"en": "Attendance Check"
+},
+{
+"jp": "ダブル幻影キック",
+"en": "Double Phantom Kick"
+},
+{
+"jp": "空中ダブル幻影キック",
+"en": "Air Double Phantom Kick"
+},
+{
+"jp": "ファイヤー連撃拳",
+"en": "Fire Combo Fist"
+}
+],
+[
+{
+"jp": "タッチダウンウエーブ",
+"en": "Touchdown Wave"
+},
+{
+"jp": "裏裡門",
+"en": "Hidden Gate"
+},
+{
+"jp": "ガッツアッパー",
+"en": "Guts Upper"
+},
+{
+"jp": "炎舞脚",
+"en": "Flame Dance Kick"
+},
+{
+"jp": "スーパータッチダウン",
+"en": "Super Touchdown"
+},
+{
+"jp": "気功塊",
+"en": "Ki Mass"
+},
+{
+"jp": "空中気功塊",
+"en": "Air Ki Mass"
+},
+{
+"jp": "ブローラッシュ",
+"en": "Blow Rush"
+}
+],
+[
+{
+"jp": "ロングシュート",
+"en": "Long Shoot"
+},
+{
+"jp": "バイシクルキック",
+"en": "Bicycle Kick"
+},
+{
+"jp": "エキサイティングキック",
+"en": "Exciting Kick"
+},
+{
+"jp": "ライジングキック",
+"en": "Rising Kick"
+},
+{
+"jp": "爆裂Vゴール",
+"en": "Explosive V-Goal"
+},
+{
+"jp": "スーパーエキサイティングキック",
+"en": "Super Exciting Kick"
+}
+],
+[
+{
+"jp": "大嵐",
+"en": "Great Storm"
+},
+{
+"jp": "人工呼吸",
+"en": "Mouth-to-Mouth"
+},
+{
+"jp": "スクリューパイルドライバー",
+"en": "Screw Pile Driver"
+},
+{
+"jp": "Wスクリューパイルドライバー",
+"en": "Double Screw Pile Driver"
+},
+{
+"jp": "無双正拳突き",
+"en": "Peerless Fist Thrust"
+},
+{
+"jp": "トリプルスクリューパイルドライバー",
+"en": "Triple Screw Pile Driver"
+}
+],
+[
+{
+"jp": "波動拳",
+"en": "Wave Fist"
+},
+{
+"jp": "幻影キック",
+"en": "Phantom Kick"
+},
+{
+"jp": "スクリューパイルドライバー",
+"en": "Screw Pile Driver"
+},
+{
+"jp": "雷神アッパー",
+"en": "Thunder God Upper"
+},
+{
+"jp": "真空波動拳",
+"en": "Vacuum Wave Fist"
+},
+{
+"jp": "Wスクリューパイルドライバー",
+"en": "Double Screw Pile Driver"
+},
+{
+"jp": "ダブル幻影キック",
+"en": "Double Phantom Kick"
+},
+{
+"jp": "スーパー雷神アッパー",
+"en": "Super Thunder God Upper"
+}
+],
+[
+{
+"jp": "側転",
+"en": "Cartwheel"
+},
+{
+"jp": "気功塊",
+"en": "Ki Mass"
+},
+{
+"jp": "雷神アッパー",
+"en": "Thunder God Upper"
+},
+{
+"jp": "ショックウエーブ",
+"en": "Shock Wave"
+},
+{
+"jp": "スーパー側転",
+"en": "Super Cartwheel"
+},
+{
+"jp": "スーパー雷神アッパー",
+"en": "Super Thunder God Upper"
+},
+{
+"jp": "スーパーショックウエーブ",
+"en": "Super Shock Wave"
+},
+{
+"jp": "硬気功塊",
+"en": "Hard Ki Mass"
+}
+],
+[
+{
+"jp": "ロングシュート",
+"en": "Long Shoot"
+},
+{
+"jp": "人工呼吸",
+"en": "Mouth-to-Mouth"
+},
+{
+"jp": "クロスカウンター",
+"en": "Cross Counter"
+},
+{
+"jp": "号外!",
+"en": "Extra!"
+},
+{
+"jp": "爆裂Vゴール",
+"en": "Explosive V-Goal"
+},
+{
+"jp": "熱血クロスカウンター",
+"en": "Hot-Blood Cross Counter"
+},
+{
+"jp": "個人メドレー",
+"en": "Individual Medley"
+}
+],
+[
+{
+"jp": "ヘブンズクロス",
+"en": "Heaven's Cross"
+},
+{
+"jp": "ファイヤーアタック",
+"en": "Fire Attack"
+},
+{
+"jp": "死の介護",
+"en": "Deadly Nursing Care"
+},
+{
+"jp": "島津流正波拳",
+"en": "Shimazu Seiha Fist"
+},
+{
+"jp": "乱れ桜",
+"en": "Falling Cherry Blossoms"
+},
+{
+"jp": "超バタ足",
+"en": "Super Flutter Kick"
+},
+{
+"jp": "ファイヤー旋風脚",
+"en": "Fire Whirlwind Kick"
+}
+],
+[
+{
+"jp": "トリプルツイスター",
+"en": "Triple Twister"
+},
+{
+"jp": "超バタ足",
+"en": "Super Flutter Kick"
+},
+{
+"jp": "忌野流六腑突き",
+"en": "Imano Six-Organ Thrust"
+},
+{
+"jp": "全開気合弾",
+"en": "Full Spirit Bullet"
+},
+{
+"jp": "島津流真実直拳",
+"en": "Shimazu True Fist"
+},
+{
+"jp": "ダブル幻影キック",
+"en": "Double Phantom Kick"
+},
+{
+"jp": "噴火山",
+"en": "Eruption"
+}
+],
+[
+{
+"jp": "硬気功塊",
+"en": "Hard Ki Mass"
+},
+{
+"jp": "咲桜拳",
+"en": "Cherry Bloom Fist"
+},
+{
+"jp": "全開流星キック",
+"en": "Full Meteor Kick"
+},
+{
+"jp": "春一番",
+"en": "First Spring Gale"
+},
+{
+"jp": "爆裂Vゴール",
+"en": "Explosive V-Goal"
+},
+{
+"jp": "個人メドレー",
+"en": "Individual Medley"
+},
+{
+"jp": "スーパータッチダウン",
+"en": "Super Touchdown"
+}
+],
+[
+{
+"jp": "クロスカウンター",
+"en": "Cross Counter"
+},
+{
+"jp": "背中語り",
+"en": "Back Talk"
+},
+{
+"jp": "気合キック",
+"en": "Spirit Kick"
+},
+{
+"jp": "熱血クロスカウンター",
+"en": "Hot-Blood Cross Counter"
+},
+{
+"jp": "男の背中",
+"en": "A Man's Back"
+},
+{
+"jp": "熱血気合キック",
+"en": "Hot-Blood Spirit Kick"
+}
+]
+]
+}

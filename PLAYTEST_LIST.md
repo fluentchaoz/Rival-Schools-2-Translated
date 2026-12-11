@@ -362,3 +362,6 @@ Seen: `EDIT CHARACTER ENTRY` and `Saved Fighters` (Mode Select > Edit).
 Seen: side buttons, Not loaded, Load data? Yes/No, Loading, No save data for this mode, Press a button.
 - Unseen (need an Edit character): fighter menu buttons, help lines, status/profile panels, memory card errors. Check line breaks, centring and Boy/Girl.
 - Cosmetic: the Yes highlight covers only two letters.
+
+## v199 (2026-12-11): Edit mode move-name pictures, unseen
+Built from `DAT2/EDITCE.BIZ`, offline-verified only. Needs an Edit character to appear. Check that each fighter's move list is legible, centred and not clipped, and that no sheet is garbled.
