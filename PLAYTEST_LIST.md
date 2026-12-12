@@ -374,3 +374,6 @@ After an ending (EDSR) and in School Life credits (MGSTAFF1): green role titles 
 
 ## v202 (2026-12-11): gallery captions, unseen
 Open the Memories gallery (bonus menu, needs unlocked scenes): each backdrop shows an English place name centred in the black band under it; check that long ones (Parasol Beach, Dept. Store, Residential) are readable and nothing from the old caption remains.
+
+## v203 (2026-12-11): CEFT3 banners, unseen
+Find the mode that uses CEFT3 (probably Training or Team Battle); at round start the banner should read ROUND 1-5 / FIGHT! / FINAL ROUND / FINISH, with the same split lettering seen in the normal fights.
