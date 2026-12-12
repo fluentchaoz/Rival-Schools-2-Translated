@@ -368,3 +368,6 @@ Built from `DAT2/EDITCE.BIZ`, offline-verified only. Needs an Edit character to 
 
 ## v200 (2026-12-11): finishing-move strips, unseen
 Fight HUD seen intact. Check after a finishing-move KO (a tag finisher): `FRIENDSHIP TEAM-UP` on the pink bar and `FINISHING MOVE` beside the FIN ISH banner; legibility, and that `MOVE` does not touch the HITS counter.
+
+## v201 (2026-12-11): staff credits, unseen
+After an ending (EDSR) and in School Life credits (MGSTAFF1): green role titles in English, names in Japanese. Check: no title touches a name or the next column, nothing clipped at the right edge, the CAPCOM logo page and the `(KANA ORDER)` note look right.

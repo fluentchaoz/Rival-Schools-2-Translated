@@ -42,3 +42,6 @@ Consequences for the plan:
 - **Staff credits are one batch job**: translate the 1024x256 and 768x256 sheets once (they appear in EDSR too), then write the same bytes into all 20 MGSTAFF1 members and EDSR. The members are LZ streams, so each needs `surgical_patch` (v199 method) and the archive table stays the same if the slot size is kept.
 - **OMOIDE captions are a second batch job**: about a dozen distinct caption texts, repainted on the strip at the bottom of each of the 46 unique backdrops, then fanned out to the 205 copies. The caption strip is a plain black band with italic white text, so the HUD painter's text style is not needed; the original font is simple.
 - The 768x256 sheets in OMOIDE (19 unique) and NKBG (18) have not been viewed at full size; they could be art composites (as in `m1 0x42000`) or text. Check before building.
+
+## Status after v201
+Item 1 (staff roll) is done offline in v201 (roles only; names untouched). Next in the ranked list: OMOIDE captions, CEFT3 banners and Training text, school songs, certificate, save title, PASS.BIN.
