@@ -371,3 +371,6 @@ Fight HUD seen intact. Check after a finishing-move KO (a tag finisher): `FRIEND
 
 ## v201 (2026-12-11): staff credits, unseen
 After an ending (EDSR) and in School Life credits (MGSTAFF1): green role titles in English, names in Japanese. Check: no title touches a name or the next column, nothing clipped at the right edge, the CAPCOM logo page and the `(KANA ORDER)` note look right.
+
+## v202 (2026-12-11): gallery captions, unseen
+Open the Memories gallery (bonus menu, needs unlocked scenes): each backdrop shows an English place name centred in the black band under it; check that long ones (Parasol Beach, Dept. Store, Residential) are readable and nothing from the old caption remains.

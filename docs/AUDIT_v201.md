@@ -45,3 +45,5 @@ Consequences for the plan:
 
 ## Status after v201
 Item 1 (staff roll) is done offline in v201 (roles only; names untouched). Next in the ranked list: OMOIDE captions, CEFT3 banners and Training text, school songs, certificate, save title, PASS.BIN.
+
+v202 paints the OMOIDE gallery captions offline (all 205 backdrop copies). Remaining: CEFT3 banners and Training text, school songs, certificate, save title, PASS.BIN, and a look at the 768x256 sheets in OMOIDE and NKBG.
