@@ -28,3 +28,17 @@ and scans raw data of DAT1 and the EXE for Shift-JIS runs. This replaces the v45
 
 ## Looked at and fine
 EDSR/ED*/EDB* art, MENU previews, MGBG*/ED* character art, MGSTAT icons, KOUBAI portraits and the glyph atlas: no text to translate.
+
+## Follow-up: the three big archives (read 2026-12-11)
+Layout: each file starts with a 0x800-byte table of `u32 offset, u32 size` pairs (sector aligned); every member is an LZ stream holding indexed TIMs. All three are byte-identical to the original disc. Contact sheets: `JG2-Project/work/audit201/archives/`.
+
+| File | Members | Images (unique) | What is in it |
+|---|---|---|---|
+| `DAT2/MGSTAFF1.BIZ` | 20 | 380 (323) | character-route ending art (416x192 strips), plus the **same staff-credit text sheets in every member**: one unique 1024x256 and one unique 768x256 at 0xa0000 / 0xc0800, and a 256x256 `PRESENTED BY CAPCOM`. |
+| `DAT2/OMOIDE.TZZ` | 90 | 539 (304) | Memories gallery: 256x244 location backdrops (205 copies, 46 unique) with a **baked Japanese caption** on a black strip (教室, 屋上, グラウンド, 海の家, 縁日, プールサイド, 恋愛神社, 2F廊下, 喫茶店, パーティ会場, 渡り廊下, ステージ), character cut-outs, and 768x256 composite sheets. |
+| `DAT2/NKBG.BIZ` | 18 | 241 (172) | character poses and 256x208 location backgrounds; the first sheet shows no captions. Not fully reviewed. |
+
+Consequences for the plan:
+- **Staff credits are one batch job**: translate the 1024x256 and 768x256 sheets once (they appear in EDSR too), then write the same bytes into all 20 MGSTAFF1 members and EDSR. The members are LZ streams, so each needs `surgical_patch` (v199 method) and the archive table stays the same if the slot size is kept.
+- **OMOIDE captions are a second batch job**: about a dozen distinct caption texts, repainted on the strip at the bottom of each of the 46 unique backdrops, then fanned out to the 205 copies. The caption strip is a plain black band with italic white text, so the HUD painter's text style is not needed; the original font is simple.
+- The 768x256 sheets in OMOIDE (19 unique) and NKBG (18) have not been viewed at full size; they could be art composites (as in `m1 0x42000`) or text. Check before building.
