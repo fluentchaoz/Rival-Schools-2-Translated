@@ -1,4 +1,4 @@
-# What is left to translate (as of v217, 2026-12-12)
+# What is left to translate (as of v218, 2026-12-12)
 
 One list. "Changed" means differs from the original disc; it does not mean proofread or seen in game.
 
@@ -25,7 +25,7 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 | Last four posters (text review) | `DAT2/CARD.BIZ` | review |
 
 ## Menu / system text
-- Word sheet in `DAT2/EDITMOJI.TIZ` (TIM at stream offset 0x21000): キャラデータ, パスワード入力, パスワード表示, CPUエディット, 登録抹消, 中止, 確認 and the move-guide words. Drawn by sprite tables in `SLPS_021.20` (around 0x7993c) and by `0xffRC` string codes.
+- Single glyph cells on the `DAT2/EDITMOJI.TIZ` word sheet (性別, 男女, 削除, 表示 and the like) are still Japanese; no rewritten string uses them, and whether any sprite draws them is unknown.
 - Modchip shutdown notice (`KOUBAI2.BIN`, `MGTIT`, `MODESEL.BIN`).
 - Prompts seen mixed-language: `Is this lineup OK?`, `Play again?`, `Shuffle team order?` (queue 007).
 
@@ -35,4 +35,4 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 - Voices and movies are out of scope (not subtitled).
 
 ## Built but never seen in game
-Password code-menu lines, stat labels and ratings, memory-card save title, Ending pictures, edit portraits, gallery captions, staff credits, CEFT3 banners, tournament certificate, TRUE BOND burst, HYO / NAGARE / ROBERTO labels, Training GO! and team-up/dream/guts strips, school-song lyrics and backdrops, loading cards 15/16/17/30/31/33, finishing-move strips.
+Edit word-sheet labels (need a saved EDIT fighter), Password code-menu lines, stat labels and ratings, memory-card save title, Ending pictures, edit portraits, gallery captions, staff credits, CEFT3 banners, tournament certificate, TRUE BOND burst, HYO / NAGARE / ROBERTO labels, Training GO! and team-up/dream/guts strips, school-song lyrics and backdrops, loading cards 15/16/17/30/31/33, finishing-move strips.
