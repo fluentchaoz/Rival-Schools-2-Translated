@@ -1,4 +1,4 @@
-# What is left to translate (as of v218, 2026-12-12)
+# What is left to translate (as of v219, 2026-12-12)
 
 One list. "Changed" means differs from the original disc; it does not mean proofread or seen in game.
 
@@ -26,13 +26,12 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 
 ## Menu / system text
 - Single glyph cells on the `DAT2/EDITMOJI.TIZ` word sheet (性別, 男女, 削除, 表示 and the like) are still Japanese; no rewritten string uses them, and whether any sprite draws them is unknown.
-- Modchip shutdown notice (`KOUBAI2.BIN`, `MGTIT`, `MODESEL.BIN`).
-- Prompts seen mixed-language: `Is this lineup OK?`, `Play again?`, `Shuffle team order?` (queue 007).
 
 ## Not yet checked (could hold more)
+- Kanji glyph cells for school and place names on the `SELP` sheets; whether any screen still draws them.
 - 768x256 sheets in `OMOIDE.TZZ` and `NKBG.BIZ`.
 - Signs inside fight stage textures (a poolside "no running" sign was seen in game).
 - Voices and movies are out of scope (not subtitled).
 
 ## Built but never seen in game
-Edit word-sheet labels (need a saved EDIT fighter), Password code-menu lines, stat labels and ratings, memory-card save title, Ending pictures, edit portraits, gallery captions, staff credits, CEFT3 banners, tournament certificate, TRUE BOND burst, HYO / NAGARE / ROBERTO labels, Training GO! and team-up/dream/guts strips, school-song lyrics and backdrops, loading cards 15/16/17/30/31/33, finishing-move strips.
+Shutdown notice, the three selection prompts other than shuffle, Edit word-sheet labels (need a saved EDIT fighter), Password code-menu lines, stat labels and ratings, memory-card save title, Ending pictures, edit portraits, gallery captions, staff credits, CEFT3 banners, tournament certificate, TRUE BOND burst, HYO / NAGARE / ROBERTO labels, Training GO! and team-up/dream/guts strips, school-song lyrics and backdrops, loading cards 15/16/17/30/31/33, finishing-move strips.
