@@ -1,4 +1,4 @@
-# What is left to translate (as of v216, 2026-12-12)
+# What is left to translate (as of v217, 2026-12-12)
 
 One list. "Changed" means differs from the original disc; it does not mean proofread or seen in game.
 
@@ -25,8 +25,7 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 | Last four posters (text review) | `DAT2/CARD.BIZ` | review |
 
 ## Menu / system text
-- **Password entry heading is garbled** (パスワード入力 reads with `ST`, `TE` in it): it borrows large cells that the English Options headings repainted (`MOJI2.TIZ`). The heading sprite list is not found yet.
-- Password screens: a few words use `0xffNN` special glyphs; only the plain strings and the lines rewritten whole are English.
+- Word sheet in `DAT2/EDITMOJI.TIZ` (TIM at stream offset 0x21000): キャラデータ, パスワード入力, パスワード表示, CPUエディット, 登録抹消, 中止, 確認 and the move-guide words. Drawn by sprite tables in `SLPS_021.20` (around 0x7993c) and by `0xffRC` string codes.
 - Modchip shutdown notice (`KOUBAI2.BIN`, `MGTIT`, `MODESEL.BIN`).
 - Prompts seen mixed-language: `Is this lineup OK?`, `Play again?`, `Shuffle team order?` (queue 007).
 
