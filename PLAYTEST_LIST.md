@@ -377,3 +377,9 @@ Open the Memories gallery (bonus menu, needs unlocked scenes): each backdrop sho
 
 ## v203 (2026-12-11): CEFT3 banners, unseen
 Find the mode that uses CEFT3 (probably Training or Team Battle); at round start the banner should read ROUND 1-5 / FIGHT! / FINAL ROUND / FINISH, with the same split lettering seen in the normal fights.
+
+## v204 (2026-12-12): Training combo counter, seen
+Training (Mode Select, 5 Downs) shows TTL / COMBO / DAMAGE and DAMAGE; a faint dark dot after DAMAGE is a known leftover. Still Japanese: the Start menu (メニュー ...) and tips. Open risk: builds made with the surgical stream patcher (v200-v203) may decode wrongly in game; see HANDOFF v204.
+
+## v205 (2026-12-12): rebuilt streams, unseen
+Look at any ending picture, the edit-mode portraits (needs saved EDIT data) and the Memories gallery: no stray gradient lines or speckle where the art should be blank. Supersedes the v200-v203 stream risk noted under v204.

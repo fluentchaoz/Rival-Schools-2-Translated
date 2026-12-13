@@ -9,7 +9,7 @@ import struct
 
 
 def parse(data):
-    """Return (tokens, end_pos). token = ('L', word) | ('M', dist, n, ext) where dist==0 means zero-fill | ('T',) terminator."""
+    """Return (tokens, end_pos). token = ('L', word) | ('M', dist, n, ext) | ('T',) terminator. dist==0 is read as zero-fill but never emitted."""
     p = 0
     toks = []
 
@@ -87,17 +87,8 @@ def encode_span(target, start, end, window=2047, maxchain=600):
     i = start
     while i < end:
         w = target[i]
-        # zero fill run
-        if w == 0:
-            n = 0
-            while i + n < end and target[i + n] == 0 and n < 65535:
-                n += 1
-            if n >= 2:
-                toks.append(('M', 0, n, n > 31))
-                for j in range(i, i + n):
-                    pos[0].append(j)
-                i += n
-                continue
+        # Zero runs go through the ordinary matcher. A distance-0 "zero fill" token is never used by the game's own
+        # streams and the game writes garbage for it (found on v204 by comparing VRAM).
         best = bd = 0
         cands = pos[w]
         # drop out-of-window
