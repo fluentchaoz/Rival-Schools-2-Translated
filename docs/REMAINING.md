@@ -39,4 +39,7 @@ character cut-outs were not all looked at.
 - Voices and movies are out of scope (not subtitled).
 
 ## Built but never seen in game
-Shutdown notice, the three selection prompts other than shuffle, Edit word-sheet labels (need a saved EDIT fighter), Password code-menu lines, stat labels and ratings, memory-card save title, Ending pictures, edit portraits, gallery captions, staff credits, CEFT3 banners, tournament certificate, TRUE BOND burst, HYO / NAGARE / ROBERTO labels, Training GO! and team-up/dream/guts strips, school-song lyrics and backdrops, loading cards 15/16/17/30/31/33, finishing-move strips.
+Shutdown notice, the `Is this lineup OK?` prompt, Edit word-sheet labels (need a saved EDIT fighter), Password code-menu lines, stat labels and ratings, memory-card save title, Ending pictures, edit portraits, gallery captions, staff credits, CEFT3 banners, TRUE BOND burst, the GO!, team-up and guts strips, school-song lyrics and backdrops, loading cards 15/16/17/30/31/33, finishing-move strips.
+
+Seen on v219 (fresh boot): tournament certificate, `Play again?`, `Shuffle team order?`, the bracket WINNER,
+HYO / NAGARE / ROBERTO name labels, the DREAM ATTACK strip (from a CPU attack).

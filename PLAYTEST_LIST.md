@@ -418,3 +418,8 @@ RECOVERY, ON, OFF, BACK. SHOW COMMAND LIST is painted but is not in the menu's l
 
 ## v210 (2026-12-12): shorter WAKABA, unseen
 Card 31: the final A of WAKABA should sit above "Now loading".
+
+## v219 playtest (2026-12-12)
+- Seen: tournament certificate (all-CPU bracket with one idle team), `Play again?`, `Shuffle team order?`, HUD name labels HYO, NAGARE, ROBERTO, SHOMA, DREAM ATTACK strip.
+- Not reachable: Bonus viewers (nothing owned without save data).
+- Not triggered: team-up (needs two buttons at once; the keyboard bindings have no L1/R1).
