@@ -1,4 +1,4 @@
-# What is left to translate (as of v211, 2026-12-12)
+# What is left to translate (as of v212, 2026-12-12)
 
 One list. "Changed" means differs from the original disc; it does not mean proofread or seen in game.
 
@@ -20,7 +20,7 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 |---|---|---|
 | Award certificate | `DAT2/TOROFY.BIZ` | ChatGPT art, then import |
 | 友情 burst, two vertical name labels, 電/流 badges, 先制 popup | `DAT2/CEFT1.BIZ` | painter |
-| Training gold labels (開始, ツープラトン, 完全燃焼, 根性) | `DAT2/CEFT3.BIZ` TIM 0x10800 | painter |
+| "スア" pair beside the small digits, use unknown | `DAT2/CEFT3.BIZ` TIM 0x10800 | find where it shows |
 | Fundamentals Exam 6, second-term HUD counters, exam character-select choices | SIKEN files | painter |
 | Last four posters (text review) | `DAT2/CARD.BIZ` | review |
 
@@ -36,4 +36,4 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 - Voices and movies are out of scope (not subtitled).
 
 ## Built but never seen in game
-Ending pictures, edit portraits, gallery captions, staff credits, CEFT3 banners, school-song lyrics and backdrops, loading cards 15/16/17/30/31/33, finishing-move strips.
+Ending pictures, edit portraits, gallery captions, staff credits, CEFT3 banners, Training GO! and team-up/dream/guts strips, school-song lyrics and backdrops, loading cards 15/16/17/30/31/33, finishing-move strips.
