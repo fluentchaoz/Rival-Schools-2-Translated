@@ -1,4 +1,4 @@
-# What is left to translate (as of v206, 2026-12-12)
+# What is left to translate (as of v208, 2026-12-12)
 
 One list. "Changed" means differs from the original disc; it does not mean proofread or seen in game.
 
@@ -17,7 +17,6 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 ## Pictures with Japanese
 | What | Where | Who |
 |---|---|---|
-| Loading cards 15 (ジャイアント雷蔵), 16 (handwritten note), 17 (雹), 30 (一文字伐), 31 (若葉ひなた), 33 (シャッターチャンス!) | `DAT2/ALOAD32.BIZ` | ChatGPT art, then import |
 | School-song backdrop titles (Taiyo, Gorin, Gedo) | `DAT2/KOUKA00/01/03.BIZ` TIM 0 | ChatGPT art, then import |
 | Award certificate | `DAT2/TOROFY.BIZ` | ChatGPT art, then import |
 | 友情 burst, two vertical name labels, 電/流 badges, 先制 popup | `DAT2/CEFT1.BIZ` | painter |
@@ -37,4 +36,4 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 - Voices and movies are out of scope (not subtitled).
 
 ## Built but never seen in game
-Ending pictures, edit portraits, gallery captions, staff credits, CEFT3 banners, school-song lyrics, finishing-move strips.
+Ending pictures, edit portraits, gallery captions, staff credits, CEFT3 banners, school-song lyrics, loading cards 15/16/17/30/31/33, finishing-move strips.

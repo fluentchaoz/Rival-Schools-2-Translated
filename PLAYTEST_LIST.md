@@ -386,3 +386,9 @@ Look at any ending picture, the edit-mode portraits (needs saved EDIT data) and 
 
 ## v206 (2026-12-12): school-song lyrics, unseen
 Open a school song: the English lines should be fully on screen and readable over the backdrop; check whether the sheet scrolls (lines must not be cut).
+
+## v207 (2026-12-12): loading card 33, unseen
+Loading cards are random: when Ran's camera card appears, "SHUTTER CHANCE!" should be clean, with no leftover Japanese or odd colors around the letters.
+
+## v208 (2026-12-12): five more loading cards, unseen
+When the Giant Raizo, Ran sketch ("It's a scoop!"), Hyo, Batsu or Hinata name card appears: lettering clean, no Japanese left, no odd colors.
