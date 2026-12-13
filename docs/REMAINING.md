@@ -1,4 +1,4 @@
-# What is left to translate (as of v214, 2026-12-12)
+# What is left to translate (as of v216, 2026-12-12)
 
 One list. "Changed" means differs from the original disc; it does not mean proofread or seen in game.
 
@@ -25,8 +25,8 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 | Last four posters (text review) | `DAT2/CARD.BIZ` | review |
 
 ## Menu / system text
-- Password screen (`DAT1/PASS.BIN`), never examined.
-- Memory-card save title (`DAT1/MGAME.BIN`, `SLPS_021.20`).
+- **Password entry heading is garbled** (パスワード入力 reads with `ST`, `TE` in it): it borrows large cells that the English Options headings repainted (`MOJI2.TIZ`). The heading sprite list is not found yet.
+- Password screens: a few words use `0xffNN` special glyphs; only the plain strings and the lines rewritten whole are English.
 - Modchip shutdown notice (`KOUBAI2.BIN`, `MGTIT`, `MODESEL.BIN`).
 - Prompts seen mixed-language: `Is this lineup OK?`, `Play again?`, `Shuffle team order?` (queue 007).
 
@@ -36,4 +36,4 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 - Voices and movies are out of scope (not subtitled).
 
 ## Built but never seen in game
-Ending pictures, edit portraits, gallery captions, staff credits, CEFT3 banners, tournament certificate, TRUE BOND burst, HYO / NAGARE / ROBERTO labels, Training GO! and team-up/dream/guts strips, school-song lyrics and backdrops, loading cards 15/16/17/30/31/33, finishing-move strips.
+Password code-menu lines, stat labels and ratings, memory-card save title, Ending pictures, edit portraits, gallery captions, staff credits, CEFT3 banners, tournament certificate, TRUE BOND burst, HYO / NAGARE / ROBERTO labels, Training GO! and team-up/dream/guts strips, school-song lyrics and backdrops, loading cards 15/16/17/30/31/33, finishing-move strips.
