@@ -2,16 +2,17 @@
 
 One list. "Changed" means differs from the original disc; it does not mean proofread or seen in game.
 
-## Dating sim / story text (`DAT2/MG*.BIZ`, 78 records), counted on v206
-| Group | Changed | Still Japanese |
-|---|---:|---:|
-| Dialogue, both player variants (selectors 0/1) | 40,133 | 6 |
-| Names, stats, items (selector 2) | 12,938 | 322 slots (84 distinct) |
-| Daily prompts (selectors 3/4) | 5,928 | 0 |
-| Memory-card messages (selector 5) | 2,340 | 78 slots (1 distinct) |
-| Practice descriptions (selector 6) | 890 | 4 |
+## Dating sim / story text (`DAT2/MG*.BIZ`, 78 records), rechecked on v210
+No Japanese was found in dialogue, prompts, stats, items or practice descriptions. The earlier counts (6 dialogue,
+322 name/stat slots, 78 memory-card, 4 practice) were almost all English already in the original wide letters
+(CLEAR!, NO DATA, DATA ERROR, CANCEL, ?, digits). Translated strings were also checked for leftover kana: only digits
+and punctuation from the original font remain.
 
-Count script: `tools/audit_remaining_text.py` (paths edited to the newest BIN).
+Still Japanese, and apparently developer debug menus (inferred, never seen in play; `make_dialogue_spec_v47.py`
+calls the pick menus "debug-style"):
+- "誰にしますか" (pick a character) name list, 78 records.
+- Month, day, school, club and event pick menus in MGK04.BIZ, MGT00.BIZ (English elsewhere; skipped for lack of space).
+
 Not done: proofreading every route in game (line breaks, meaning, names). Only samples of paths have been played.
 
 ## Pictures with Japanese
