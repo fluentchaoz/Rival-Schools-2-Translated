@@ -1,4 +1,4 @@
-# What is left to translate (as of v209, 2026-12-12)
+# What is left to translate (as of v211, 2026-12-12)
 
 One list. "Changed" means differs from the original disc; it does not mean proofread or seen in game.
 
@@ -25,7 +25,6 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 | Last four posters (text review) | `DAT2/CARD.BIZ` | review |
 
 ## Menu / system text
-- Training pause menu and tips (glyph table; string records not found yet).
 - Password screen (`DAT1/PASS.BIN`), never examined.
 - Memory-card save title (`DAT1/MGAME.BIN`, `SLPS_021.20`).
 - Modchip shutdown notice (`KOUBAI2.BIN`, `MGTIT`, `MODESEL.BIN`).

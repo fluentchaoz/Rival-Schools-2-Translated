@@ -399,5 +399,10 @@ On each school song screen (Taiyo, Gorin, Gedo): English school name clean, no J
 ### v209 playtest result (2026-12-12, fresh boot, test-only card-forcing disc `qa/TEST-v209-cards`)
 Seen in Solo Play loads and clean: cards 15 (Giant Raizo), 16 (It's a scoop!), 30 (Batsu Ichimonji), 31 (Hinata Wakaba). Not seen: 17 (Hyo), 33 (Shutter Chance). Not checked: school backdrops (screens locked). Flaw: on card 31 "Now loading" covers the last letter of WAKABA (the Japanese column ended higher); on card 30 it covers the bottom I of ICHIMONJI (the Japanese reached there too). Noticed: a Japanese wall sign (poolside, no running) on a fight stage.
 
+## v211 (2026-12-12): Training pause menu, seen
+Fresh boot, `qa/v211-training-menu`, Training, then Start. Seen in English and lined up: MENU, RESUME TRAINING,
+SITUATION SETUP, CHANGE CHARACTER, BACK TO MODE MENU; in Situation Setup: ENEMY STATE (STAND, CROUCH, JUMP), GUARD,
+RECOVERY, ON, OFF, BACK. SHOW COMMAND LIST is painted but is not in the menu's line table and was not seen.
+
 ## v210 (2026-12-12): shorter WAKABA, unseen
 Card 31: the final A of WAKABA should sit above "Now loading".
