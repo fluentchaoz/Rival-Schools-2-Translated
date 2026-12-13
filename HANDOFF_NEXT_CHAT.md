@@ -2,7 +2,9 @@
 
 **Canonical checkout (the only one to edit): `C:/Users/Fluent/JG2-Project/repo`.** Open Claude or Codex there. Older copies, such as the dated Codex folder `Documents/Codex/2026-11-29/le/work/repo`, are stale snapshots: do not edit them. See `docs/FILE_MANAGEMENT.md`.
 
-**v213 (2026-12-12, current playable): last CEFT1 name labels and the 友情 burst** (`tools/fight_names_v213.py`): HYO, NAGARE, HAYATO, ROBERTO, and TRUE BOND on the effects sheet (TIM 0, identical in CEFT1-6, all patched). CUE `C:/Users/Fluent/JG2-Project/qa/v213-fight-names/justice-gakuen2-fight-names.cue`, BIN SHA-256 `5e759a39c59366d9c9d38f7675f97cf605e616ec7057f5f615d5e02f923459df` (master: v212). Only HAYATO seen in game.
+**v214 (2026-12-12, current playable, unseen): English tournament certificate** (`tools/certificate_v214.py`, art `Downloads/JG2-images-for-chatgpt/certificate-en.png`). CUE `C:/Users/Fluent/JG2-Project/qa/v214-certificate/justice-gakuen2-certificate.cue`, BIN SHA-256 `79df5f0358ca23e0dd40b5fc569454adcd5c945407957fda13ca7df48d0ff712` (master: v213). `DAT1/PLSEL4.BIN` draws the page and the team letter; the letter position is the two immediates at 0x7edc / 0x7ee4, its glyph table at 0x7b0.
+
+**v213 (2026-12-12): last CEFT1 name labels and the 友情 burst** (`tools/fight_names_v213.py`): HYO, NAGARE, HAYATO, ROBERTO, and TRUE BOND on the effects sheet (TIM 0, identical in CEFT1-6, all patched). CUE `C:/Users/Fluent/JG2-Project/qa/v213-fight-names/justice-gakuen2-fight-names.cue`, BIN SHA-256 `5e759a39c59366d9c9d38f7675f97cf605e616ec7057f5f615d5e02f923459df` (master: v212). Only HAYATO seen in game.
 
 **v212 (2026-12-12): English Training gold labels** (`tools/training_labels_v212.py`): GO!, FRIENDSHIP TEAM-UP, DREAM ATTACK, GUTS COUNTER, HIT on `DAT2/CEFT3.BIZ` TIM 0x10800. CUE `C:/Users/Fluent/JG2-Project/qa/v212-training-labels/justice-gakuen2-training-labels.cue`, BIN SHA-256 `b8b7198302455df27b8594240805952eb10a36b719d341b62e4fbd4560b24f1e` (master: v211). Only HIT seen in game.
 
