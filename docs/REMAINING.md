@@ -1,4 +1,4 @@
-# What is left to translate (as of v208, 2026-12-12)
+# What is left to translate (as of v209, 2026-12-12)
 
 One list. "Changed" means differs from the original disc; it does not mean proofread or seen in game.
 
@@ -17,7 +17,6 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 ## Pictures with Japanese
 | What | Where | Who |
 |---|---|---|
-| School-song backdrop titles (Taiyo, Gorin, Gedo) | `DAT2/KOUKA00/01/03.BIZ` TIM 0 | ChatGPT art, then import |
 | Award certificate | `DAT2/TOROFY.BIZ` | ChatGPT art, then import |
 | 友情 burst, two vertical name labels, 電/流 badges, 先制 popup | `DAT2/CEFT1.BIZ` | painter |
 | Training gold labels (開始, ツープラトン, 完全燃焼, 根性) | `DAT2/CEFT3.BIZ` TIM 0x10800 | painter |
@@ -36,4 +35,4 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 - Voices and movies are out of scope (not subtitled).
 
 ## Built but never seen in game
-Ending pictures, edit portraits, gallery captions, staff credits, CEFT3 banners, school-song lyrics, loading cards 15/16/17/30/31/33, finishing-move strips.
+Ending pictures, edit portraits, gallery captions, staff credits, CEFT3 banners, school-song lyrics and backdrops, loading cards 15/16/17/30/31/33, finishing-move strips.

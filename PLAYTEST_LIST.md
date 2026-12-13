@@ -392,3 +392,6 @@ Loading cards are random: when Ran's camera card appears, "SHUTTER CHANCE!" shou
 
 ## v208 (2026-12-12): five more loading cards, unseen
 When the Giant Raizo, Ran sketch ("It's a scoop!"), Hyo, Batsu or Hinata name card appears: lettering clean, no Japanese left, no odd colors.
+
+## v209 (2026-12-12): school backdrops, unseen
+On each school song screen (Taiyo, Gorin, Gedo): English school name clean, no Japanese left, lyrics still drawn over it.
