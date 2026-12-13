@@ -399,6 +399,10 @@ On each school song screen (Taiyo, Gorin, Gedo): English school name clean, no J
 ### v209 playtest result (2026-12-12, fresh boot, test-only card-forcing disc `qa/TEST-v209-cards`)
 Seen in Solo Play loads and clean: cards 15 (Giant Raizo), 16 (It's a scoop!), 30 (Batsu Ichimonji), 31 (Hinata Wakaba). Not seen: 17 (Hyo), 33 (Shutter Chance). Not checked: school backdrops (screens locked). Flaw: on card 31 "Now loading" covers the last letter of WAKABA (the Japanese column ended higher); on card 30 it covers the bottom I of ICHIMONJI (the Japanese reached there too). Noticed: a Japanese wall sign (poolside, no running) on a fight stage.
 
+## v213 (2026-12-12): last name labels and the friendship burst, HAYATO seen
+Fresh boot, `qa/v213-fight-names`, Solo Play with Hayato + Hyo: the label under Hayato's health bar reads HAYATO.
+Unseen: HYO, NAGARE (two lines, NAG / ARE), ROBERTO, and TRUE BOND in the dream-attack burst (was 友情).
+
 ## v212 (2026-12-12): Training gold labels, HIT seen
 Fresh boot, `qa/v212-training-labels`, Training: a two-hit combo shows `2 HIT` in English. Not triggered, so unseen:
 GO! (was 開始), FRIENDSHIP TEAM-UP, DREAM ATTACK, GUTS COUNTER. No start banner appeared entering Training.

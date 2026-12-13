@@ -2,7 +2,9 @@
 
 **Canonical checkout (the only one to edit): `C:/Users/Fluent/JG2-Project/repo`.** Open Claude or Codex there. Older copies, such as the dated Codex folder `Documents/Codex/2026-11-29/le/work/repo`, are stale snapshots: do not edit them. See `docs/FILE_MANAGEMENT.md`.
 
-**v212 (2026-12-12, current playable): English Training gold labels** (`tools/training_labels_v212.py`): GO!, FRIENDSHIP TEAM-UP, DREAM ATTACK, GUTS COUNTER, HIT on `DAT2/CEFT3.BIZ` TIM 0x10800. CUE `C:/Users/Fluent/JG2-Project/qa/v212-training-labels/justice-gakuen2-training-labels.cue`, BIN SHA-256 `b8b7198302455df27b8594240805952eb10a36b719d341b62e4fbd4560b24f1e` (master: v211). Only HIT seen in game.
+**v213 (2026-12-12, current playable): last CEFT1 name labels and the 友情 burst** (`tools/fight_names_v213.py`): HYO, NAGARE, HAYATO, ROBERTO, and TRUE BOND on the effects sheet (TIM 0, identical in CEFT1-6, all patched). CUE `C:/Users/Fluent/JG2-Project/qa/v213-fight-names/justice-gakuen2-fight-names.cue`, BIN SHA-256 `5e759a39c59366d9c9d38f7675f97cf605e616ec7057f5f615d5e02f923459df` (master: v212). Only HAYATO seen in game.
+
+**v212 (2026-12-12): English Training gold labels** (`tools/training_labels_v212.py`): GO!, FRIENDSHIP TEAM-UP, DREAM ATTACK, GUTS COUNTER, HIT on `DAT2/CEFT3.BIZ` TIM 0x10800. CUE `C:/Users/Fluent/JG2-Project/qa/v212-training-labels/justice-gakuen2-training-labels.cue`, BIN SHA-256 `b8b7198302455df27b8594240805952eb10a36b719d341b62e4fbd4560b24f1e` (master: v211). Only HIT seen in game.
 
 **v211 (2026-12-12, seen in game): English Training pause menu** (`tools/training_menu_v211.py`). CUE `C:/Users/Fluent/JG2-Project/qa/v211-training-menu/justice-gakuen2-training-menu.cue`, BIN SHA-256 `bda2237706d2e1bbce6fa014a81ad0bfa81c031f88be644298ff84b21549ed47` (master: v210). The menu letters are 24x12 cells at the top of `DAT2/CEFT3.BIZ` TIM 0x10800; `DAT1/TRAIN.BIN` holds each line as `count, (column, row, cells)*`, with a pointer table at 0x130. The "yellow tips paragraph" in earlier notes was this glyph atlas. What is left: `docs/REMAINING.md`.
 
