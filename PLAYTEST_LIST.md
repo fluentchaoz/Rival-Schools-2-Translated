@@ -427,3 +427,8 @@ Card 31: the final A of WAKABA should sit above "Now loading".
 ## v221 playtest (2026-12-13)
 - Seen: exam popup ('99 Exam / Review the Basics), second-term counter "① TRY N", the FIRST popup after a first hit.
 - Not triggered: PF mark (needs a perfect win), counter rows ② and ③ after the change.
+
+## v222 playtest (2026-12-13)
+- Seen: School Life opening dialogue at the new spacing, help menu columns, cursor on both columns, one help answer.
+- To check: status, shop, save/load, name entry and choice boxes in School Life for cursor or column alignment.
+- "YOU KNOW HINATA, YES" (help answer) looks like it lost its ending; check the script.

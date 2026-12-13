@@ -2,7 +2,14 @@
 
 **Canonical checkout (the only one to edit): `C:/Users/Fluent/JG2-Project/repo`.** Open Claude or Codex there. Older copies, such as the dated Codex folder `Documents/Codex/2026-11-29/le/work/repo`, are stale snapshots: do not edit them. See `docs/FILE_MANAGEMENT.md`.
 
-**v221 (2026-12-13, current playable): second-term exam counters** (`tools/exam_counter_v221.py`, CEFT4/CEFT6): a row reads
+**v222 (2026-12-13, current playable): School Life letters 12 px apart instead of 20** (`tools/dialogue_spacing_v222.py`,
+MGAME.BIN text positions and menu cursor tables). CUE `C:/Users/Fluent/JG2-Project/qa/v222-spacing-menus/justice-gakuen2-dialogue-spacing.cue`,
+BIN SHA-256 `0e981de1152eb12e528b3a73ba162c73dbc40236b7463137831f0d709b5d9205` (master: v221). Seen in game: opening
+dialogue, the two-column help menu and its cursor. Other School Life screens with text or a cursor are unchecked; the
+other overlays (MGENT, MGAME01-07, MGTIT) still space at 20. `qa/v222-dialogue-spacing` and `qa/v222-all-spacing` are
+superseded test builds.
+
+**v221 (2026-12-13): second-term exam counters** (`tools/exam_counter_v221.py`, CEFT4/CEFT6): a row reads
 "① TRY N" (seen in game). CUE `C:/Users/Fluent/JG2-Project/qa/v221-exam-counter/justice-gakuen2-exam-counter.cue`, BIN
 SHA-256 `140d6056fc46c6a97d83a2b216bd9b37cd9eeb68cfd060532ceb61fe6477006f` (master: v220).
 
