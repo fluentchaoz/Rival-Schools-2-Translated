@@ -423,3 +423,7 @@ Card 31: the final A of WAKABA should sit above "Now loading".
 - Seen: tournament certificate (all-CPU bracket with one idle team), `Play again?`, `Shuffle team order?`, HUD name labels HYO, NAGARE, ROBERTO, SHOMA, DREAM ATTACK strip.
 - Not reachable: Bonus viewers (nothing owned without save data).
 - Not triggered: team-up (needs two buttons at once; the keyboard bindings have no L1/R1).
+
+## v221 playtest (2026-12-13)
+- Seen: exam popup ('99 Exam / Review the Basics), second-term counter "① TRY N", the FIRST popup after a first hit.
+- Not triggered: PF mark (needs a perfect win), counter rows ② and ③ after the change.

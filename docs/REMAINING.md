@@ -18,10 +18,7 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 ## Pictures with Japanese
 | What | Where | Who |
 |---|---|---|
-| 先制 (first hit) popup | source not found (not in the CEFT sheets searched) | find |
-| 完全 win-mark icon (beside V / D / T / P) | `DAT2/CEFT1.BIZ` TIM 0x10800 | painter |
 | "スア" pair beside the small digits, use unknown | `DAT2/CEFT3.BIZ` TIM 0x10800 | find where it shows |
-| Fundamentals Exam 6, second-term HUD counters, exam character-select choices | SIKEN files | painter |
 | Last four posters (text review) | `DAT2/CARD.BIZ` | review |
 
 ## Menu / system text
@@ -43,3 +40,6 @@ Shutdown notice, the `Is this lineup OK?` prompt, Edit word-sheet labels (need a
 
 Seen on v219 (fresh boot): tournament certificate, `Play again?`, `Shuffle team order?`, the bracket WINNER,
 HYO / NAGARE / ROBERTO name labels, the DREAM ATTACK strip (from a CPU attack).
+
+v220/v221: the first-hit popup (FIRST) and the second-term HUD counters (TRY) were seen in game. The PF
+win mark needs a perfect win and is unseen.

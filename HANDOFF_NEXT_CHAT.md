@@ -1,8 +1,17 @@
-# START HERE (updated 2026-12-09)
+# START HERE (updated 2026-12-13)
 
 **Canonical checkout (the only one to edit): `C:/Users/Fluent/JG2-Project/repo`.** Open Claude or Codex there. Older copies, such as the dated Codex folder `Documents/Codex/2026-11-29/le/work/repo`, are stale snapshots: do not edit them. See `docs/FILE_MANAGEMENT.md`.
 
-**v219 (2026-12-12, current playable): English forced-shutdown notice** (`tools/shutdown_notice_v219.py`), in MODESEL, KOUBAI2, MGTIT and the compressed MGTIT.BIZ. CUE `C:/Users/Fluent/JG2-Project/qa/v219-shutdown-notice/justice-gakuen2-shutdown-notice.cue`, BIN SHA-256 `6b4c5521a7b666944c4f86170001ae5e22d81128690b7790678a299998322d9f` (master: v218). Offline checks only; the notice appears only on modchip detection. The `Is this lineup OK?` / `Play again?` / `Shuffle team order?` prompts were already English on all five SELP sheets (v190).
+**v221 (2026-12-13, current playable): second-term exam counters** (`tools/exam_counter_v221.py`, CEFT4/CEFT6): a row reads
+"① TRY N" (seen in game). CUE `C:/Users/Fluent/JG2-Project/qa/v221-exam-counter/justice-gakuen2-exam-counter.cue`, BIN
+SHA-256 `140d6056fc46c6a97d83a2b216bd9b37cd9eeb68cfd060532ceb61fe6477006f` (master: v220).
+
+**v220 (2026-12-13): first-hit popup and perfect mark** (`tools/popup_art_v220.py`, CEFT1). The 先制 popup is the right
+44 px of the フィニッシュ strip, so v200's "FINISHING MOVE" made it read "MOVE". Now FINISH + FIRST (seen in game);
+完全 win mark is PF (unseen). BIN SHA-256 `34c8952778c7d0567f5d3bc9753a7a7e993392029b3b142a7ffd768486ddc23e` (master: v219).
+The exam character-select choices were already English.
+
+**v219 (2026-12-12): English forced-shutdown notice** (`tools/shutdown_notice_v219.py`), in MODESEL, KOUBAI2, MGTIT and the compressed MGTIT.BIZ. CUE `C:/Users/Fluent/JG2-Project/qa/v219-shutdown-notice/justice-gakuen2-shutdown-notice.cue`, BIN SHA-256 `6b4c5521a7b666944c4f86170001ae5e22d81128690b7790678a299998322d9f` (master: v218). Offline checks only; the notice appears only on modchip detection. The `Is this lineup OK?` / `Play again?` / `Shuffle team order?` prompts were already English on all five SELP sheets (v190).
 
 **v218 (2026-12-12, labels unseen): English word labels on the Edit sheet** (`tools/edit_words_v218.py`): DELETE, CONFIRM, FIGHTER DATA, PASSWORD ENTRY, CPU EDIT, SHOW PASSWORD, BATTLE TACTICS and the five usage ratings. CUE `C:/Users/Fluent/JG2-Project/qa/v218-edit-words/justice-gakuen2-edit-words.cue`, BIN SHA-256 `a3b11f8788507dc46b0ca7421ebb602a241a9dc9cef76fa81625314fa4370523` (master: v217). Offline checks only: the screens that show these need a saved EDIT fighter.
 
