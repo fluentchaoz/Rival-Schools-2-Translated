@@ -383,3 +383,6 @@ Training (Mode Select, 5 Downs) shows TTL / COMBO / DAMAGE and DAMAGE; a faint d
 
 ## v205 (2026-12-12): rebuilt streams, unseen
 Look at any ending picture, the edit-mode portraits (needs saved EDIT data) and the Memories gallery: no stray gradient lines or speckle where the art should be blank. Supersedes the v200-v203 stream risk noted under v204.
+
+## v206 (2026-12-12): school-song lyrics, unseen
+Open a school song: the English lines should be fully on screen and readable over the backdrop; check whether the sheet scrolls (lines must not be cut).
