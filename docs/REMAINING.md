@@ -27,9 +27,14 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 ## Menu / system text
 - Single glyph cells on the `DAT2/EDITMOJI.TIZ` word sheet (性別, 男女, 削除, 表示 and the like) are still Japanese; no rewritten string uses them, and whether any sprite draws them is unknown.
 
+## Signs painted into artwork (left as is unless wanted)
+`OMOIDE.TZZ` and `NKBG.BIZ` were checked on v219: the wide portrait sheets, event pictures, town backgrounds and a
+sample of the gallery backdrops. No Japanese interface text or captions; only signs inside the art (beach-contest and
+shop banners, food stalls, the culture festival board, haunted-house and shrine signs, cafe menus). The narrow
+character cut-outs were not all looked at.
+
 ## Not yet checked (could hold more)
 - Kanji glyph cells for school and place names on the `SELP` sheets; whether any screen still draws them.
-- 768x256 sheets in `OMOIDE.TZZ` and `NKBG.BIZ`.
 - Signs inside fight stage textures (a poolside "no running" sign was seen in game).
 - Voices and movies are out of scope (not subtitled).
 
