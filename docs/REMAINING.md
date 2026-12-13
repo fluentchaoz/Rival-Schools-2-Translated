@@ -32,6 +32,7 @@ Not done: proofreading every route in game (line breaks, meaning, names). Only s
 
 ## Not yet checked (could hold more)
 - 768x256 sheets in `OMOIDE.TZZ` and `NKBG.BIZ`.
+- Signs inside fight stage textures (a poolside "no running" sign was seen in game).
 - Voices and movies are out of scope (not subtitled).
 
 ## Built but never seen in game

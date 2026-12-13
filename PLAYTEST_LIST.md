@@ -395,3 +395,9 @@ When the Giant Raizo, Ran sketch ("It's a scoop!"), Hyo, Batsu or Hinata name ca
 
 ## v209 (2026-12-12): school backdrops, unseen
 On each school song screen (Taiyo, Gorin, Gedo): English school name clean, no Japanese left, lyrics still drawn over it.
+
+### v209 playtest result (2026-12-12, fresh boot, test-only card-forcing disc `qa/TEST-v209-cards`)
+Seen in Solo Play loads and clean: cards 15 (Giant Raizo), 16 (It's a scoop!), 30 (Batsu Ichimonji), 31 (Hinata Wakaba). Not seen: 17 (Hyo), 33 (Shutter Chance). Not checked: school backdrops (screens locked). Flaw: on card 31 "Now loading" covers the last letter of WAKABA (the Japanese column ended higher); on card 30 it covers the bottom I of ICHIMONJI (the Japanese reached there too). Noticed: a Japanese wall sign (poolside, no running) on a fight stage.
+
+## v210 (2026-12-12): shorter WAKABA, unseen
+Card 31: the final A of WAKABA should sit above "Now loading".
