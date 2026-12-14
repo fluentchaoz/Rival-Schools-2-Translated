@@ -432,3 +432,29 @@ Card 31: the final A of WAKABA should sit above "Now loading".
 - Seen: School Life opening dialogue at the new spacing, help menu columns, cursor on both columns, one help answer.
 - To check: status, shop, save/load, name entry and choice boxes in School Life for cursor or column alignment.
 - "YOU KNOW HINATA, YES" (help answer) looks like it lost its ending; check the script.
+
+## v222 School Life screens (2026-12-13, fresh boot, up to the entrance exam)
+- Aligned: PLAY/LOAD menu, help menu and SKIP, dialogue, name-entry grid and side buttons, school / sex / date / subject / word choice boxes, face select.
+- Bug: the enrollment form's "IS EVERYTHING CORRECT?" banner leaves Japanese "んか？" showing to its right (`screenshots/KEEP/schoollife-v222/enrollment-confirm-leftover.jpg`).
+- Bug: LOAD with no save shows Japanese "ファイルがありません / なにかボタンをおしてください".
+- Cosmetic: wide gap in "CHOOSE 3 FAVORITE   WORD".
+- Not yet checked: exam, status, shop, save.
+
+## v222 School Life, after the exam (2026-12-13)
+- Seen and aligned: first-week events, daily CONTINUE / STATUS / DIARY menu, STATUS, DIARY menu, BACKUP, save slot list (nothing saved).
+- Bug: the baseball club practice menu and its chart labels are entirely Japanese (`baseball-practice-menu-japanese.jpg`).
+- Bug: stat-change arrows cover the words UP / DOWN / DECREASED (`stat-updown-arrows.jpg`, `stat-decreased-arrow.jpg`). Likely from v222's 12 px spacing with arrow positions still on the 20 px grid (not confirmed).
+- To check: the typed name's "B" looks broken on STATUS (`status-name-B.jpg`); dialogue addressing the player showed "03!" for nickname "0".
+- Not reached: shop, midterm exam, other clubs' practice menus, filled save slots.
+
+## v223 stat arrows (built 2026-12-13, NOT yet seen in game)
+- `tools/stat_arrows_v223.py`: the nine arrow x offsets (MGAME.BIN 0x21d4) all moved to 194, right of the longest stat line. Correction to the v222 note: the arrows never followed the 20 px grid; they sat in the two blank cells of the Japanese messages.
+- CUE `JG2-Project/qa/v223-stat-arrows/justice-gakuen2-stat-arrows.cue`, BIN SHA-256 `37b3c44b3efdd040951246dda2d837351c7755335cf093894295929a46dc8082` (master v222, 1 sector, verify_disc, catalog and LZ check passed).
+- To check: exam result "INT DECREASED!!" and a club practice result.
+
+## v223b playtest (2026-12-14)
+- Seen and fixed: stat arrows sit in one column clear of the text on the club results (`v223b-arrows-fixed.jpg`). v223 (offset 194) still clipped the exam's "INCREASED!!"; v223b (246) was not re-seen on the exam line.
+- Aligned: field-trip choice box, club list, join YES/NO, coach's replay choice.
+- Still Japanese: title-screen load prompt "どのデータではじめますか?" (and 太陽学園 / 月 / 日 in the slot list); in-game save slot shows 太陽学園.
+- To check: exam question header reads "QUEST" (cut off "QUESTION"?); the exam stat line shows "PO" for "POT".
+- Not reached: shop, midterm, other clubs' practice menus.

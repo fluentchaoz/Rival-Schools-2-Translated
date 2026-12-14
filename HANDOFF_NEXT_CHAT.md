@@ -2,6 +2,8 @@
 
 **Canonical checkout (the only one to edit): `C:/Users/Fluent/JG2-Project/repo`.** Open Claude or Codex there. Older copies, such as the dated Codex folder `Documents/Codex/2026-11-29/le/work/repo`, are stale snapshots: do not edit them. See `docs/FILE_MANAGEMENT.md`.
 
+**v223b (2026-12-14, current playable): School Life stat arrows moved clear of the English text** (`tools/stat_arrows_v223.py`, the nine x offsets at MGAME.BIN 0x21d4 are now 246). CUE `C:/Users/Fluent/JG2-Project/qa/v223b-stat-arrows/justice-gakuen2-stat-arrows.cue`, BIN SHA-256 `08a8d15a15d2f96b46f581f3ab453e3351ae4bcadd496bbbd0802eace2782a9e` (master: v222). Seen in game: club results (ATTACK/DEFENSE/STAMINA/GUTS UP). The entrance exam's longer line was not re-seen at 246 (measured to clear it). `qa/v223-stat-arrows` (194) is superseded. **Shortcut for School Life tests:** memory card slot 1 holds a save just after the entrance exam (April 8, player AC, nickname 0): School Life > LOAD. Card backup from before it: `work/memcard-backup-20261213`. Open bugs: see PLAYTEST_LIST.md (2026-12-13/14).
+
 **v222 (2026-12-13, current playable): School Life letters 12 px apart instead of 20** (`tools/dialogue_spacing_v222.py`,
 MGAME.BIN text positions and menu cursor tables). CUE `C:/Users/Fluent/JG2-Project/qa/v222-spacing-menus/justice-gakuen2-dialogue-spacing.cue`,
 BIN SHA-256 `0e981de1152eb12e528b3a73ba162c73dbc40236b7463137831f0d709b5d9205` (master: v221). Seen in game: opening
